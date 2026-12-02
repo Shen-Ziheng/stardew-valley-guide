@@ -1,0 +1,962 @@
+{
+  "id": "starter",
+  "name": "Four-topic player questions",
+  "version": 4,
+  "status": "frozen",
+  "origin": "Adapted from a player discussion on r/StardewValley · Adapted from a player discussion on the Stardew Valley Forums",
+  "queries": [
+    {
+      "id": "crops-01",
+      "text": "Should I plant strawberry seeds right after the first Egg Festival or save them for year two?",
+      "topic": "crops",
+      "split": "dev",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/16gxff6/"
+    },
+    {
+      "id": "crops-02",
+      "text": "Why did some of my pumpkins take longer to mature when I planted them all on the same day?",
+      "topic": "crops",
+      "split": "dev",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/1vaw8p0/"
+    },
+    {
+      "id": "crops-03",
+      "text": "Will my melons survive when summer ends if they're still growing?",
+      "topic": "crops",
+      "split": "test",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/1qs8tzf/"
+    },
+    {
+      "id": "crops-04",
+      "text": "For Ancient Fruit in the greenhouse, should I use Speed-Gro or fertilizer if I'm turning it into wine?",
+      "topic": "crops",
+      "split": "test",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/tnyz9z/"
+    },
+    {
+      "id": "crops-05",
+      "text": "How do I harvest a giant pumpkin, and can I leave it there through winter?",
+      "topic": "crops",
+      "split": "test",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/1qdt6ph/"
+    },
+    {
+      "id": "crops-06",
+      "text": "Can I plant fruit tree saplings on the tiles around the edge of the greenhouse?",
+      "topic": "crops",
+      "split": "test",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/1q37ngk/"
+    },
+    {
+      "id": "fishing-01",
+      "text": "I'm new to fishing on Switch. What does the Training Rod do, and how can I make the minigame easier?",
+      "topic": "fishing",
+      "split": "dev",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/1erfqf2/"
+    },
+    {
+      "id": "fishing-02",
+      "text": "Where should I fish for money early in the game?",
+      "topic": "fishing",
+      "split": "dev",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/fishing-spots.36230/"
+    },
+    {
+      "id": "fishing-03",
+      "text": "How can I catch a catfish in my first spring with a low fishing level?",
+      "topic": "fishing",
+      "split": "test",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/1un0gch/"
+    },
+    {
+      "id": "fishing-04",
+      "text": "When and where can I get a walleye for the Community Center?",
+      "topic": "fishing",
+      "split": "test",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/how-to-catch-a-walleye-and-or-a-sturgeon-and-or-an-eel.49034/"
+    },
+    {
+      "id": "fishing-05",
+      "text": "I only have a few crab pots and some bait. Does it matter whether I put the pots in the ocean or a river?",
+      "topic": "fishing",
+      "split": "test",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/rock-crabs-not-going-in-inventory-after-being-killed.10809/"
+    },
+    {
+      "id": "fishing-06",
+      "text": "What game version lets me put the Legend in a fish pond?",
+      "topic": "fishing",
+      "split": "test",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/1q72goh/"
+    },
+    {
+      "id": "bundles-01",
+      "text": "We saw the Community Center cutscene in co-op. What do we do to unlock the bundles?",
+      "topic": "bundles",
+      "split": "dev",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/community-center-not-working.27834/"
+    },
+    {
+      "id": "bundles-02",
+      "text": "Which Fish Tank bundle fish should I catch first in spring so I don't miss them until next year?",
+      "topic": "bundles",
+      "split": "dev",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/the-best-order-to-catch-fish-for-the-community-center.13945/"
+    },
+    {
+      "id": "bundles-03",
+      "text": "How can I get the red cabbage for the Dye Bundle in year one?",
+      "topic": "bundles",
+      "split": "test",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/finishing-the-community-center-in-the-1st-year.4052/"
+    },
+    {
+      "id": "bundles-04",
+      "text": "Can I donate another copy of an item I've already put in the Animal Bundle?",
+      "topic": "bundles",
+      "split": "test",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/bug-for-community-center.10328/"
+    },
+    {
+      "id": "bundles-05",
+      "text": "What can I turn in for the Missing Bundle after I finish the Community Center?",
+      "topic": "bundles",
+      "split": "test",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/completing-the-community-center-and-the-missing-bundle-on-the-earliest-possible-day.7202/"
+    },
+    {
+      "id": "bundles-06",
+      "text": "How many gold-star crops do I need for the Quality Crops Bundle to unlock the greenhouse?",
+      "topic": "bundles",
+      "split": "test",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/hardest-room-in-community-center-for-you.7883/"
+    },
+    {
+      "id": "gifts-01",
+      "text": "What can I give Sebastian early on to raise our friendship?",
+      "topic": "gifts",
+      "split": "dev",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/1hfphwo/"
+    },
+    {
+      "id": "gifts-02",
+      "text": "How many hearts do I need to ask someone to dance at my first Flower Dance, and can gifts get me there?",
+      "topic": "gifts",
+      "split": "dev",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/flower-dance.8662/"
+    },
+    {
+      "id": "gifts-03",
+      "text": "Do gifts work differently after marriage? My friendship with Leah seems stuck at ten hearts.",
+      "topic": "gifts",
+      "split": "test",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/please-help-friendship-doesnt-increase-after-marriage-windows.42731/"
+    },
+    {
+      "id": "gifts-04",
+      "text": "Can I give Leo a Stardrop Tea and a loved gift on his birthday, and how much friendship is that worth?",
+      "topic": "gifts",
+      "split": "test",
+      "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+      "source_url": "https://forums.stardewvalley.net/threads/bug-related-to-friendship-score-and-cooking-recipes-earned-from-it.36744/"
+    },
+    {
+      "id": "gifts-05",
+      "text": "Why aren't my gifts to the Dwarf raising his friendship?",
+      "topic": "gifts",
+      "split": "test",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/18d3cic/"
+    },
+    {
+      "id": "gifts-06",
+      "text": "I've already given a villager two gifts this week. Can I still give them something on their birthday?",
+      "topic": "gifts",
+      "split": "test",
+      "origin": "Adapted from a player discussion on r/StardewValley",
+      "source_url": "https://www.reddit.com/r/StardewValley/comments/1ewn621/"
+    }
+  ],
+  "pools": {
+    "crops-01": [
+      "wiki-1444",
+      "wiki-3394",
+      "wiki-1742",
+      "wiki-1826",
+      "wiki-11697",
+      "wiki-879",
+      "wiki-266",
+      "wiki-1493",
+      "wiki-6170",
+      "wiki-4035",
+      "wiki-265"
+    ],
+    "crops-02": [
+      "wiki-16953",
+      "wiki-3072",
+      "wiki-3213",
+      "wiki-1742",
+      "wiki-7030",
+      "wiki-1493",
+      "wiki-345",
+      "wiki-1370",
+      "wiki-5595",
+      "wiki-3394"
+    ],
+    "crops-03": [
+      "wiki-1428",
+      "wiki-1368",
+      "wiki-1370",
+      "wiki-264",
+      "wiki-262",
+      "wiki-4339",
+      "wiki-4063",
+      "wiki-345",
+      "wiki-273",
+      "wiki-5485",
+      "wiki-209",
+      "wiki-3394",
+      "wiki-1851",
+      "wiki-266"
+    ],
+    "crops-04": [
+      "wiki-885",
+      "wiki-5885",
+      "wiki-9844",
+      "wiki-1853",
+      "wiki-345",
+      "wiki-1849",
+      "wiki-902",
+      "wiki-1978",
+      "wiki-1878",
+      "wiki-11738",
+      "wiki-527",
+      "wiki-12349",
+      "wiki-1368"
+    ],
+    "crops-05": [
+      "wiki-285",
+      "wiki-9764",
+      "wiki-261",
+      "wiki-1872",
+      "wiki-345",
+      "wiki-209",
+      "wiki-5777",
+      "wiki-15341",
+      "wiki-8796",
+      "wiki-3735",
+      "wiki-1493",
+      "wiki-4842"
+    ],
+    "crops-06": [
+      "wiki-3593",
+      "wiki-11812",
+      "wiki-11810",
+      "wiki-1368",
+      "wiki-3598",
+      "wiki-3597",
+      "wiki-16953",
+      "wiki-3596",
+      "wiki-3594",
+      "wiki-3595"
+    ],
+    "fishing-01": [
+      "wiki-13764",
+      "wiki-10119",
+      "wiki-9740",
+      "wiki-2710",
+      "wiki-14846",
+      "wiki-3029",
+      "wiki-4685",
+      "wiki-6170",
+      "wiki-261",
+      "wiki-1742"
+    ],
+    "fishing-02": [
+      "wiki-7803",
+      "wiki-10119",
+      "wiki-261",
+      "wiki-9719",
+      "wiki-213",
+      "wiki-3394",
+      "wiki-209",
+      "wiki-1494",
+      "wiki-3795",
+      "wiki-8476",
+      "wiki-13764",
+      "wiki-2464"
+    ],
+    "fishing-03": [
+      "wiki-13231",
+      "wiki-2489",
+      "wiki-16533",
+      "wiki-293",
+      "wiki-3029",
+      "wiki-283",
+      "wiki-5655",
+      "wiki-208",
+      "wiki-5992",
+      "wiki-15009"
+    ],
+    "fishing-04": [
+      "wiki-2207",
+      "wiki-1574",
+      "wiki-2981",
+      "wiki-5595",
+      "wiki-6073",
+      "wiki-527",
+      "wiki-282",
+      "wiki-1974",
+      "wiki-6216",
+      "wiki-15933"
+    ],
+    "fishing-05": [
+      "wiki-12349",
+      "wiki-6138",
+      "wiki-3394",
+      "wiki-208",
+      "wiki-15003",
+      "wiki-14812",
+      "wiki-14938",
+      "wiki-1517",
+      "wiki-293",
+      "wiki-527"
+    ],
+    "fishing-06": [
+      "wiki-2964",
+      "wiki-1546",
+      "wiki-1742",
+      "wiki-209",
+      "wiki-2500",
+      "wiki-208",
+      "wiki-7803",
+      "wiki-12411",
+      "wiki-11697",
+      "wiki-6216"
+    ],
+    "bundles-01": [
+      "wiki-7803",
+      "wiki-1574",
+      "wiki-1742",
+      "wiki-5805",
+      "wiki-213",
+      "wiki-6216",
+      "wiki-269",
+      "wiki-6170",
+      "wiki-527",
+      "wiki-5595"
+    ],
+    "bundles-02": [
+      "wiki-11533",
+      "wiki-3029",
+      "wiki-287",
+      "wiki-261",
+      "wiki-1742",
+      "wiki-293",
+      "wiki-264",
+      "wiki-273",
+      "wiki-3394",
+      "wiki-13764"
+    ],
+    "bundles-03": [
+      "wiki-527",
+      "wiki-2582",
+      "wiki-1847",
+      "wiki-2094",
+      "wiki-12349",
+      "wiki-2623",
+      "wiki-6234",
+      "wiki-1841",
+      "wiki-4054",
+      "wiki-2595"
+    ],
+    "bundles-04": [
+      "wiki-11628",
+      "wiki-273",
+      "wiki-1459",
+      "wiki-3394",
+      "wiki-13764",
+      "wiki-1931",
+      "wiki-5485",
+      "wiki-1742",
+      "wiki-3980",
+      "wiki-6170"
+    ],
+    "bundles-05": [
+      "wiki-3980",
+      "wiki-5595",
+      "wiki-289",
+      "wiki-6216",
+      "wiki-2207",
+      "wiki-1742",
+      "wiki-5803",
+      "wiki-527",
+      "wiki-1574",
+      "wiki-280"
+    ],
+    "bundles-06": [
+      "wiki-1707",
+      "wiki-527",
+      "wiki-1516",
+      "wiki-16953",
+      "wiki-11532",
+      "wiki-1368",
+      "wiki-345",
+      "wiki-1742",
+      "wiki-1475",
+      "wiki-12349"
+    ],
+    "gifts-01": [
+      "wiki-289",
+      "wiki-261",
+      "wiki-273",
+      "wiki-260",
+      "wiki-265",
+      "wiki-1541",
+      "wiki-548",
+      "wiki-2079",
+      "wiki-3973",
+      "wiki-262"
+    ],
+    "gifts-02": [
+      "wiki-264",
+      "wiki-273",
+      "wiki-258",
+      "wiki-291",
+      "wiki-255",
+      "wiki-263",
+      "wiki-1542",
+      "wiki-285",
+      "wiki-283",
+      "wiki-259"
+    ],
+    "gifts-03": [
+      "wiki-264",
+      "wiki-258",
+      "wiki-273",
+      "wiki-1541",
+      "wiki-266",
+      "wiki-259",
+      "wiki-265",
+      "wiki-255",
+      "wiki-261",
+      "wiki-291"
+    ],
+    "gifts-04": [
+      "wiki-269",
+      "wiki-283",
+      "wiki-15029",
+      "wiki-548",
+      "wiki-288",
+      "wiki-282",
+      "wiki-278",
+      "wiki-281",
+      "wiki-275",
+      "wiki-293",
+      "wiki-290"
+    ],
+    "gifts-05": [
+      "wiki-275",
+      "wiki-278",
+      "wiki-272",
+      "wiki-273",
+      "wiki-285",
+      "wiki-255",
+      "wiki-261",
+      "wiki-289",
+      "wiki-265",
+      "wiki-274"
+    ],
+    "gifts-06": [
+      "wiki-275",
+      "wiki-548",
+      "wiki-267",
+      "wiki-255",
+      "wiki-1541",
+      "wiki-273",
+      "wiki-291",
+      "wiki-259",
+      "wiki-263",
+      "wiki-265",
+      "wiki-258"
+    ]
+  },
+  "judgments": {
+    "crops-01": {
+      "wiki-1444": 1,
+      "wiki-3394": 0,
+      "wiki-1742": 0,
+      "wiki-1826": 2,
+      "wiki-11697": 0,
+      "wiki-879": 0,
+      "wiki-266": 0,
+      "wiki-1493": 2,
+      "wiki-6170": 0,
+      "wiki-4035": 1,
+      "wiki-265": 0
+    },
+    "crops-02": {
+      "wiki-16953": 0,
+      "wiki-3072": 0,
+      "wiki-3213": 0,
+      "wiki-1742": 1,
+      "wiki-7030": 2,
+      "wiki-1493": 0,
+      "wiki-345": 2,
+      "wiki-1370": 1,
+      "wiki-5595": 0,
+      "wiki-3394": 0
+    },
+    "crops-03": {
+      "wiki-1428": 1,
+      "wiki-1368": 1,
+      "wiki-1370": 1,
+      "wiki-264": 0,
+      "wiki-262": 0,
+      "wiki-4339": 0,
+      "wiki-4063": 1,
+      "wiki-345": 2,
+      "wiki-273": 0,
+      "wiki-5485": 1,
+      "wiki-209": 0,
+      "wiki-3394": 1,
+      "wiki-1851": 1,
+      "wiki-266": 0
+    },
+    "crops-04": {
+      "wiki-885": 1,
+      "wiki-5885": 1,
+      "wiki-9844": 0,
+      "wiki-1853": 0,
+      "wiki-345": 1,
+      "wiki-1849": 0,
+      "wiki-902": 1,
+      "wiki-1978": 1,
+      "wiki-1878": 1,
+      "wiki-11738": 0,
+      "wiki-527": 0,
+      "wiki-12349": 0,
+      "wiki-1368": 0
+    },
+    "crops-05": {
+      "wiki-285": 0,
+      "wiki-9764": 0,
+      "wiki-261": 0,
+      "wiki-1872": 0,
+      "wiki-345": 2,
+      "wiki-209": 0,
+      "wiki-5777": 1,
+      "wiki-15341": 0,
+      "wiki-8796": 0,
+      "wiki-3735": 0,
+      "wiki-1493": 0,
+      "wiki-4842": 0
+    },
+    "crops-06": {
+      "wiki-3593": 1,
+      "wiki-11812": 1,
+      "wiki-11810": 1,
+      "wiki-1368": 2,
+      "wiki-3598": 1,
+      "wiki-3597": 1,
+      "wiki-16953": 2,
+      "wiki-3596": 1,
+      "wiki-3594": 1,
+      "wiki-3595": 1
+    },
+    "fishing-01": {
+      "wiki-13764": 0,
+      "wiki-10119": 0,
+      "wiki-9740": 2,
+      "wiki-2710": 0,
+      "wiki-14846": 0,
+      "wiki-3029": 1,
+      "wiki-4685": 0,
+      "wiki-6170": 0,
+      "wiki-261": 0,
+      "wiki-1742": 0
+    },
+    "fishing-02": {
+      "wiki-7803": 0,
+      "wiki-10119": 0,
+      "wiki-261": 0,
+      "wiki-9719": 0,
+      "wiki-213": 0,
+      "wiki-3394": 1,
+      "wiki-209": 0,
+      "wiki-1494": 0,
+      "wiki-3795": 0,
+      "wiki-8476": 0,
+      "wiki-13764": 0,
+      "wiki-2464": 1
+    },
+    "fishing-03": {
+      "wiki-13231": 0,
+      "wiki-2489": 1,
+      "wiki-16533": 1,
+      "wiki-293": 1,
+      "wiki-3029": 1,
+      "wiki-283": 0,
+      "wiki-5655": 0,
+      "wiki-208": 1,
+      "wiki-5992": 2,
+      "wiki-15009": 1
+    },
+    "fishing-04": {
+      "wiki-2207": 0,
+      "wiki-1574": 0,
+      "wiki-2981": 1,
+      "wiki-5595": 0,
+      "wiki-6073": 0,
+      "wiki-527": 2,
+      "wiki-282": 0,
+      "wiki-1974": 1,
+      "wiki-6216": 0,
+      "wiki-15933": 0
+    },
+    "fishing-05": {
+      "wiki-12349": 2,
+      "wiki-6138": 2,
+      "wiki-3394": 1,
+      "wiki-208": 2,
+      "wiki-15003": 0,
+      "wiki-14812": 0,
+      "wiki-14938": 0,
+      "wiki-1517": 0,
+      "wiki-293": 0,
+      "wiki-527": 2
+    },
+    "fishing-06": {
+      "wiki-2964": 0,
+      "wiki-1546": 0,
+      "wiki-1742": 2,
+      "wiki-209": 0,
+      "wiki-2500": 2,
+      "wiki-208": 0,
+      "wiki-7803": 0,
+      "wiki-12411": 0,
+      "wiki-11697": 0,
+      "wiki-6216": 0
+    },
+    "bundles-01": {
+      "wiki-7803": 0,
+      "wiki-1574": 0,
+      "wiki-1742": 0,
+      "wiki-5805": 0,
+      "wiki-213": 0,
+      "wiki-6216": 2,
+      "wiki-269": 2,
+      "wiki-6170": 0,
+      "wiki-527": 0,
+      "wiki-5595": 0
+    },
+    "bundles-02": {
+      "wiki-11533": 0,
+      "wiki-3029": 0,
+      "wiki-287": 0,
+      "wiki-261": 0,
+      "wiki-1742": 0,
+      "wiki-293": 1,
+      "wiki-264": 0,
+      "wiki-273": 0,
+      "wiki-3394": 1,
+      "wiki-13764": 0
+    },
+    "bundles-03": {
+      "wiki-527": 2,
+      "wiki-2582": 0,
+      "wiki-1847": 2,
+      "wiki-2094": 0,
+      "wiki-12349": 2,
+      "wiki-2623": 0,
+      "wiki-6234": 2,
+      "wiki-1841": 0,
+      "wiki-4054": 2,
+      "wiki-2595": 0
+    },
+    "bundles-04": {
+      "wiki-11628": 0,
+      "wiki-273": 0,
+      "wiki-1459": 0,
+      "wiki-3394": 0,
+      "wiki-13764": 0,
+      "wiki-1931": 0,
+      "wiki-5485": 0,
+      "wiki-1742": 0,
+      "wiki-3980": 0,
+      "wiki-6170": 0
+    },
+    "bundles-05": {
+      "wiki-3980": 0,
+      "wiki-5595": 0,
+      "wiki-289": 0,
+      "wiki-6216": 0,
+      "wiki-2207": 0,
+      "wiki-1742": 0,
+      "wiki-5803": 0,
+      "wiki-527": 2,
+      "wiki-1574": 0,
+      "wiki-280": 0
+    },
+    "bundles-06": {
+      "wiki-1707": 0,
+      "wiki-527": 1,
+      "wiki-1516": 0,
+      "wiki-16953": 0,
+      "wiki-11532": 0,
+      "wiki-1368": 1,
+      "wiki-345": 1,
+      "wiki-1742": 0,
+      "wiki-1475": 0,
+      "wiki-12349": 1
+    },
+    "gifts-01": {
+      "wiki-289": 0,
+      "wiki-261": 2,
+      "wiki-273": 0,
+      "wiki-260": 0,
+      "wiki-265": 0,
+      "wiki-1541": 0,
+      "wiki-548": 2,
+      "wiki-2079": 0,
+      "wiki-3973": 0,
+      "wiki-262": 0
+    },
+    "gifts-02": {
+      "wiki-264": 1,
+      "wiki-273": 1,
+      "wiki-258": 1,
+      "wiki-291": 1,
+      "wiki-255": 1,
+      "wiki-263": 1,
+      "wiki-1542": 1,
+      "wiki-285": 0,
+      "wiki-283": 0,
+      "wiki-259": 1
+    },
+    "gifts-03": {
+      "wiki-264": 1,
+      "wiki-258": 0,
+      "wiki-273": 0,
+      "wiki-1541": 2,
+      "wiki-266": 0,
+      "wiki-259": 0,
+      "wiki-265": 0,
+      "wiki-255": 0,
+      "wiki-261": 0,
+      "wiki-291": 0
+    },
+    "gifts-04": {
+      "wiki-269": 0,
+      "wiki-283": 0,
+      "wiki-15029": 1,
+      "wiki-548": 2,
+      "wiki-288": 0,
+      "wiki-282": 0,
+      "wiki-278": 0,
+      "wiki-281": 0,
+      "wiki-275": 0,
+      "wiki-293": 0,
+      "wiki-290": 0
+    },
+    "gifts-05": {
+      "wiki-275": 0,
+      "wiki-278": 0,
+      "wiki-272": 0,
+      "wiki-273": 0,
+      "wiki-285": 0,
+      "wiki-255": 0,
+      "wiki-261": 0,
+      "wiki-289": 0,
+      "wiki-265": 0,
+      "wiki-274": 0
+    },
+    "gifts-06": {
+      "wiki-275": 1,
+      "wiki-548": 2,
+      "wiki-267": 1,
+      "wiki-255": 1,
+      "wiki-1541": 0,
+      "wiki-273": 1,
+      "wiki-291": 1,
+      "wiki-259": 1,
+      "wiki-263": 1,
+      "wiki-265": 1,
+      "wiki-258": 1
+    }
+  },
+  "reviews": {
+    "crops-01": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.364815+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "crops-02": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.364815+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "crops-03": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.366318+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "crops-04": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.367321+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "crops-05": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.368322+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "crops-06": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.369322+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "fishing-01": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.371323+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "fishing-02": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.372321+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "fishing-03": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.372321+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "fishing-04": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.373595+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "fishing-05": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.375100+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "fishing-06": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.376618+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "bundles-01": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.377622+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "bundles-02": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.378193+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "bundles-03": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.379197+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "bundles-04": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.380700+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "bundles-05": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.381708+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "bundles-06": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.383208+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "gifts-01": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.384210+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "gifts-02": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.385209+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "gifts-03": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.386712+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "gifts-04": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.387716+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "gifts-05": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.388716+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    },
+    "gifts-06": {
+      "reviewer": "Project submitter",
+      "reviewed_at": "2026-11-18T15:50:51.389715+00:00",
+      "method": "human-confirmed-csv",
+      "source_sha256": "1911f42f8eec4cf93ac842a8ece36f6fa4da62baab3b37c727180aa81bc6a092"
+    }
+  },
+  "created_at": "2026-11-18T12:00:11.334165+00:00",
+  "index_id": "en-2.4.0-ac8a164e647978c8",
+  "corpus_sha256": "ac8a164e647978c88c6d2f5b7f548304dd78a0b9dfb70a60cfea1537dc23a228",
+  "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+  "retrieval_signature": "8c305160c5376869fdf3d69c6f70dbe524f2345660fee30ed88ff57466bb46c8",
+  "frozen_at": "2026-11-18T15:50:51.393224+00:00",
+  "dataset_sha256": "158802876bdbdfd37bca6b0f1370de628f01c83be8b79a5c243374782af4760c"
+}

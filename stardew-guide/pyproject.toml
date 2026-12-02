@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stardew-guide"
+version = "1.0.0"
+description = "Reproducible Stardew Valley Wiki retrieval and query expansion experiments"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi==0.162.7",
+  "uvicorn==0.54.0",
+  "httpx==0.28.1",
+  "beautifulsoup4==4.13.4",
+  "pydantic==2.14.3",
+  "lxml==5.4.0",
+  "zstandard==0.23.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.3.5"]
+
+[tool.setuptools.packages.find]
+include = ["backend*", "pipeline*", "evaluation*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

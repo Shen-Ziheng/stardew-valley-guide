@@ -1,0 +1,27 @@
+Corpus sources and licenses
+
+The corpus contains 2,011 articles by Stardew Valley Wiki contributors. Of
+these, 2,007 come from offline-stardew-valley-wiki v2.0.0, snapshot
+20260811T015121Z-7206e5e0cacc. Crops, Catfish, Bundles, and Abigail come from
+the site's Action API responses saved in a browser on November 18, 2026.
+Those responses are preserved in mediawiki-browser-sample.json.
+The import removes navigation, consolidates redirects, and turns tables into text.
+Each indexed article keeps its original URL and revision ID.
+
+  https://stardewvalleywiki.com/
+  https://github.com/cristinakity/offline-stardew-valley-wiki/releases/tag/v2.0.0
+  https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+The Wiki articles and text adaptations are licensed under CC BY-NC-SA 3.0
+unless the source page gives another license. Preserve the attributions, source
+manifest and ShareAlike terms when redistributing the Wiki text.
+See ../licenses/wiki-snapshot-content-license.txt.
+
+The 224 structured records come from chiefpansancolt/stardew-valley-data at
+commit 028b2966fee9111df26af96fd655d129e1cc0510. The import uses its text fields.
+The source is MIT-licensed, Copyright (c) 2026 Christopher Pezza.
+
+  https://github.com/chiefpansancolt/stardew-valley-data/tree/028b2966fee9111df26af96fd655d129e1cc0510
+  ../licenses/structured-data-MIT.txt
+
+The corpus manifest records the distribution, versions and checksums.

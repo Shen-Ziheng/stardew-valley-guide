@@ -1,0 +1,3449 @@
+{
+  "id": "2461c5860ba94d39ad78d5b86901ae4c",
+  "status": "completed",
+  "created_at": "2026-11-18T15:50:51.395702+00:00",
+  "cutoff": 10,
+  "split": "test",
+  "dataset_id": "starter",
+  "dataset_version": 4,
+  "dataset_sha256": "158802876bdbdfd37bca6b0f1370de628f01c83be8b79a5c243374782af4760c",
+  "engine": "Anserini / Lucene BM25 via Pyserini",
+  "index_id": "en-2.4.0-ac8a164e647978c8",
+  "corpus_sha256": "ac8a164e647978c88c6d2f5b7f548304dd78a0b9dfb70a60cfea1537dc23a228",
+  "pyserini_version": "2.4.0",
+  "analyzer": "EnglishAnalyzer (Porter stemming, default stopwords)",
+  "query_preprocessing": "shared-question-stopwords-v1",
+  "bm25": {
+    "k1": 0.9,
+    "b": 0.4
+  },
+  "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+  "original_weight": 1.0,
+  "expansion_weight": 0.35,
+  "retrieval_signature": "8c305160c5376869fdf3d69c6f70dbe524f2345660fee30ed88ff57466bb46c8",
+  "judgment_policy": "Unjudged documents count as relevance 0; zero-positive questions remain in the denominator and are reported.",
+  "methods": {
+    "bm25": {
+      "query_count": 16,
+      "mrr": 0.84375,
+      "ndcg": 0.7154515017618523,
+      "no_relevant_queries": 2,
+      "judged_at_k": 160,
+      "retrieved_at_k": 160
+    },
+    "expanded": {
+      "query_count": 16,
+      "mrr": 0.84375,
+      "ndcg": 0.7199191626653216,
+      "no_relevant_queries": 2,
+      "judged_at_k": 160,
+      "retrieved_at_k": 160
+    }
+  },
+  "topics": {
+    "bundles": {
+      "bm25": {
+        "query_count": 4,
+        "mrr": 0.75,
+        "ndcg": 0.7168450776078605,
+        "no_relevant_queries": 1,
+        "judged_at_k": 40,
+        "retrieved_at_k": 40
+      },
+      "expanded": {
+        "query_count": 4,
+        "mrr": 0.75,
+        "ndcg": 0.7168450776078605,
+        "no_relevant_queries": 1,
+        "judged_at_k": 40,
+        "retrieved_at_k": 40
+      }
+    },
+    "crops": {
+      "bm25": {
+        "query_count": 4,
+        "mrr": 1.0,
+        "ndcg": 0.8886638619834395,
+        "no_relevant_queries": 0,
+        "judged_at_k": 40,
+        "retrieved_at_k": 40
+      },
+      "expanded": {
+        "query_count": 4,
+        "mrr": 1.0,
+        "ndcg": 0.8752666809903765,
+        "no_relevant_queries": 0,
+        "judged_at_k": 40,
+        "retrieved_at_k": 40
+      }
+    },
+    "fishing": {
+      "bm25": {
+        "query_count": 4,
+        "mrr": 0.875,
+        "ndcg": 0.7818622629916098,
+        "no_relevant_queries": 0,
+        "judged_at_k": 40,
+        "retrieved_at_k": 40
+      },
+      "expanded": {
+        "query_count": 4,
+        "mrr": 0.875,
+        "ndcg": 0.7750147008497195,
+        "no_relevant_queries": 0,
+        "judged_at_k": 40,
+        "retrieved_at_k": 40
+      }
+    },
+    "gifts": {
+      "bm25": {
+        "query_count": 4,
+        "mrr": 0.75,
+        "ndcg": 0.47443480446449937,
+        "no_relevant_queries": 1,
+        "judged_at_k": 40,
+        "retrieved_at_k": 40
+      },
+      "expanded": {
+        "query_count": 4,
+        "mrr": 0.75,
+        "ndcg": 0.51255019121333,
+        "no_relevant_queries": 1,
+        "judged_at_k": 40,
+        "retrieved_at_k": 40
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "crops-03",
+      "query": "Will my melons survive when summer ends if they're still growing?",
+      "topic": "crops",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.6734371427456035,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-3394",
+            "wiki-345",
+            "wiki-5485",
+            "wiki-264",
+            "wiki-266",
+            "wiki-262",
+            "wiki-209",
+            "wiki-1851",
+            "wiki-1428",
+            "wiki-273"
+          ],
+          "query_details": {
+            "original": "Will my melons survive when summer ends if they're still growing?",
+            "normalized": "Will my melons survive when summer ends if they're still growing?",
+            "retrieval_text": "Will melons survive summer ends if they're still growing",
+            "removed_question_terms": [
+              "my",
+              "when"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "end",
+              "grow",
+              "melon",
+              "still",
+              "summer",
+              "surviv",
+              "they'r"
+            ],
+            "executed": "(contents:surviv)^1.0 (contents:still)^1.0 (contents:grow)^1.0 (contents:they'r)^1.0 (contents:end)^1.0 (contents:melon)^1.0 (contents:summer)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-3394",
+              "title": "Livin' Off The Land",
+              "source_url": "https://stardewvalleywiki.com/Livin'_Off_The_Land"
+            },
+            {
+              "id": "wiki-345",
+              "title": "Crops",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Crops&oldid=193979"
+            },
+            {
+              "id": "wiki-5485",
+              "title": "Lost Books",
+              "source_url": "https://stardewvalleywiki.com/Lost_Books"
+            },
+            {
+              "id": "wiki-264",
+              "title": "Leah",
+              "source_url": "https://stardewvalleywiki.com/Leah"
+            },
+            {
+              "id": "wiki-266",
+              "title": "Penny",
+              "source_url": "https://stardewvalleywiki.com/Penny"
+            },
+            {
+              "id": "wiki-262",
+              "title": "Abigail",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Abigail&oldid=195346"
+            },
+            {
+              "id": "wiki-209",
+              "title": "Quests",
+              "source_url": "https://stardewvalleywiki.com/Quests"
+            },
+            {
+              "id": "wiki-1851",
+              "title": "Melon",
+              "source_url": "https://stardewvalleywiki.com/Melon"
+            },
+            {
+              "id": "wiki-1428",
+              "title": "Seasons",
+              "source_url": "https://stardewvalleywiki.com/Seasons"
+            },
+            {
+              "id": "wiki-273",
+              "title": "Emily",
+              "source_url": "https://stardewvalleywiki.com/Emily"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.7943316878368014,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-3394",
+            "wiki-345",
+            "wiki-5485",
+            "wiki-1851",
+            "wiki-264",
+            "wiki-4339",
+            "wiki-209",
+            "wiki-1368",
+            "wiki-1370",
+            "wiki-4063"
+          ],
+          "query_details": {
+            "original": "Will my melons survive when summer ends if they're still growing?",
+            "normalized": "Will my melons survive when summer ends if they're still growing?",
+            "retrieval_text": "Will melons survive summer ends if they're still growing",
+            "removed_question_terms": [
+              "my",
+              "when"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [
+              {
+                "term": "crops",
+                "rule": "harvest-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Crops"
+              },
+              {
+                "term": "growth",
+                "rule": "harvest-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Crops"
+              }
+            ],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "end",
+              "grow",
+              "melon",
+              "still",
+              "summer",
+              "surviv",
+              "they'r"
+            ],
+            "executed": "(contents:surviv)^1.0 (contents:still)^1.0 (contents:grow)^1.0 (contents:they'r)^1.0 (contents:end)^1.0 (contents:growth)^0.35 (contents:melon)^1.0 (contents:crop)^0.35 (contents:summer)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-3394",
+              "title": "Livin' Off The Land",
+              "source_url": "https://stardewvalleywiki.com/Livin'_Off_The_Land"
+            },
+            {
+              "id": "wiki-345",
+              "title": "Crops",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Crops&oldid=193979"
+            },
+            {
+              "id": "wiki-5485",
+              "title": "Lost Books",
+              "source_url": "https://stardewvalleywiki.com/Lost_Books"
+            },
+            {
+              "id": "wiki-1851",
+              "title": "Melon",
+              "source_url": "https://stardewvalleywiki.com/Melon"
+            },
+            {
+              "id": "wiki-264",
+              "title": "Leah",
+              "source_url": "https://stardewvalleywiki.com/Leah"
+            },
+            {
+              "id": "wiki-4339",
+              "title": "Cranberries",
+              "source_url": "https://stardewvalleywiki.com/Cranberries"
+            },
+            {
+              "id": "wiki-209",
+              "title": "Quests",
+              "source_url": "https://stardewvalleywiki.com/Quests"
+            },
+            {
+              "id": "wiki-1368",
+              "title": "Greenhouse",
+              "source_url": "https://stardewvalleywiki.com/Greenhouse"
+            },
+            {
+              "id": "wiki-1370",
+              "title": "Pierre's General Store",
+              "source_url": "https://stardewvalleywiki.com/Pierre's_General_Store"
+            },
+            {
+              "id": "wiki-4063",
+              "title": "Melon Seeds",
+              "source_url": "https://stardewvalleywiki.com/Melon_Seeds"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "crops-04",
+      "query": "For Ancient Fruit in the greenhouse, should I use Speed-Gro or fertilizer if I'm turning it into wine?",
+      "topic": "crops",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.9484399158780439,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-885",
+            "wiki-902",
+            "wiki-1878",
+            "wiki-527",
+            "wiki-5885",
+            "wiki-11738",
+            "wiki-1849",
+            "wiki-345",
+            "wiki-1978",
+            "wiki-9844"
+          ],
+          "query_details": {
+            "original": "For Ancient Fruit in the greenhouse, should I use Speed-Gro or fertilizer if I'm turning it into wine?",
+            "normalized": "For Ancient Fruit in the greenhouse, should I use Speed-Gro or fertilizer if I'm turning it into wine?",
+            "retrieval_text": "For Ancient Fruit in the greenhouse use Speed Gro or fertilizer if I'm turning it into wine",
+            "removed_question_terms": [
+              "i",
+              "should"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "ancient",
+              "fertil",
+              "fruit",
+              "greenhous",
+              "gro",
+              "i'm",
+              "speed",
+              "turn",
+              "us",
+              "wine"
+            ],
+            "executed": "(contents:greenhous)^1.0 (contents:gro)^1.0 (contents:fruit)^1.0 (contents:fertil)^1.0 (contents:turn)^1.0 (contents:ancient)^1.0 (contents:i'm)^1.0 (contents:speed)^1.0 (contents:us)^1.0 (contents:wine)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-885",
+              "title": "Fertilizer",
+              "source_url": "https://stardewvalleywiki.com/Fertilizer"
+            },
+            {
+              "id": "wiki-902",
+              "title": "Crafting",
+              "source_url": "https://stardewvalleywiki.com/Crafting"
+            },
+            {
+              "id": "wiki-1878",
+              "title": "Ancient Fruit",
+              "source_url": "https://stardewvalleywiki.com/Ancient_Fruit"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-5885",
+              "title": "Artisan Goods",
+              "source_url": "https://stardewvalleywiki.com/Artisan_Goods"
+            },
+            {
+              "id": "wiki-11738",
+              "title": "Qi Fruit",
+              "source_url": "https://stardewvalleywiki.com/Qi_Fruit"
+            },
+            {
+              "id": "wiki-1849",
+              "title": "Hops",
+              "source_url": "https://stardewvalleywiki.com/Hops"
+            },
+            {
+              "id": "wiki-345",
+              "title": "Crops",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Crops&oldid=193979"
+            },
+            {
+              "id": "wiki-1978",
+              "title": "Keg",
+              "source_url": "https://stardewvalleywiki.com/Keg"
+            },
+            {
+              "id": "wiki-9844",
+              "title": "Dyeing",
+              "source_url": "https://stardewvalleywiki.com/Dyeing"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.7618870795651186,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-885",
+            "wiki-1878",
+            "wiki-902",
+            "wiki-527",
+            "wiki-1978",
+            "wiki-1368",
+            "wiki-1853",
+            "wiki-11738",
+            "wiki-1849",
+            "wiki-12349"
+          ],
+          "query_details": {
+            "original": "For Ancient Fruit in the greenhouse, should I use Speed-Gro or fertilizer if I'm turning it into wine?",
+            "normalized": "For Ancient Fruit in the greenhouse, should I use Speed-Gro or fertilizer if I'm turning it into wine?",
+            "retrieval_text": "For Ancient Fruit in the greenhouse use Speed Gro or fertilizer if I'm turning it into wine",
+            "removed_question_terms": [
+              "i",
+              "should"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [
+              {
+                "term": "pantry",
+                "rule": "greenhouse-unlock",
+                "source": "Domain terminology: Stardew Valley Wiki / Pantry"
+              },
+              {
+                "term": "bundles",
+                "rule": "greenhouse-unlock",
+                "source": "Domain terminology: Stardew Valley Wiki / Pantry"
+              }
+            ],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "ancient",
+              "fertil",
+              "fruit",
+              "greenhous",
+              "gro",
+              "i'm",
+              "speed",
+              "turn",
+              "us",
+              "wine"
+            ],
+            "executed": "(contents:greenhous)^1.0 (contents:gro)^1.0 (contents:fruit)^1.0 (contents:fertil)^1.0 (contents:pantri)^0.35 (contents:bundl)^0.35 (contents:turn)^1.0 (contents:ancient)^1.0 (contents:i'm)^1.0 (contents:speed)^1.0 (contents:us)^1.0 (contents:wine)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-885",
+              "title": "Fertilizer",
+              "source_url": "https://stardewvalleywiki.com/Fertilizer"
+            },
+            {
+              "id": "wiki-1878",
+              "title": "Ancient Fruit",
+              "source_url": "https://stardewvalleywiki.com/Ancient_Fruit"
+            },
+            {
+              "id": "wiki-902",
+              "title": "Crafting",
+              "source_url": "https://stardewvalleywiki.com/Crafting"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-1978",
+              "title": "Keg",
+              "source_url": "https://stardewvalleywiki.com/Keg"
+            },
+            {
+              "id": "wiki-1368",
+              "title": "Greenhouse",
+              "source_url": "https://stardewvalleywiki.com/Greenhouse"
+            },
+            {
+              "id": "wiki-1853",
+              "title": "Blueberry",
+              "source_url": "https://stardewvalleywiki.com/Blueberry"
+            },
+            {
+              "id": "wiki-11738",
+              "title": "Qi Fruit",
+              "source_url": "https://stardewvalleywiki.com/Qi_Fruit"
+            },
+            {
+              "id": "wiki-1849",
+              "title": "Hops",
+              "source_url": "https://stardewvalleywiki.com/Hops"
+            },
+            {
+              "id": "wiki-12349",
+              "title": "Remixed Bundles",
+              "source_url": "https://stardewvalleywiki.com/Remixed_Bundles"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "crops-05",
+      "query": "How do I harvest a giant pumpkin, and can I leave it there through winter?",
+      "topic": "crops",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.9327783893101107,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-345",
+            "wiki-1493",
+            "wiki-15341",
+            "wiki-3735",
+            "wiki-5777",
+            "wiki-1872",
+            "wiki-209",
+            "wiki-8796",
+            "wiki-285",
+            "wiki-261"
+          ],
+          "query_details": {
+            "original": "How do I harvest a giant pumpkin, and can I leave it there through winter?",
+            "normalized": "How do I harvest a giant pumpkin, and can I leave it there through winter?",
+            "retrieval_text": "harvest a giant pumpkin and leave it there through winter",
+            "removed_question_terms": [
+              "can",
+              "do",
+              "how",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "giant",
+              "harvest",
+              "leav",
+              "pumpkin",
+              "through",
+              "winter"
+            ],
+            "executed": "(contents:through)^1.0 (contents:harvest)^1.0 (contents:giant)^1.0 (contents:winter)^1.0 (contents:leav)^1.0 (contents:pumpkin)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-345",
+              "title": "Crops",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Crops&oldid=193979"
+            },
+            {
+              "id": "wiki-1493",
+              "title": "Festivals",
+              "source_url": "https://stardewvalleywiki.com/Festivals"
+            },
+            {
+              "id": "wiki-15341",
+              "title": "Giant Stump",
+              "source_url": "https://stardewvalleywiki.com/Giant_Stump"
+            },
+            {
+              "id": "wiki-3735",
+              "title": "Pumpkin Seeds",
+              "source_url": "https://stardewvalleywiki.com/Pumpkin_Seeds"
+            },
+            {
+              "id": "wiki-5777",
+              "title": "Junimo Hut",
+              "source_url": "https://stardewvalleywiki.com/Junimo_Hut"
+            },
+            {
+              "id": "wiki-1872",
+              "title": "Pumpkin",
+              "source_url": "https://stardewvalleywiki.com/Pumpkin"
+            },
+            {
+              "id": "wiki-209",
+              "title": "Quests",
+              "source_url": "https://stardewvalleywiki.com/Quests"
+            },
+            {
+              "id": "wiki-8796",
+              "title": "Secret Notes",
+              "source_url": "https://stardewvalleywiki.com/Secret_Notes"
+            },
+            {
+              "id": "wiki-285",
+              "title": "Marnie",
+              "source_url": "https://stardewvalleywiki.com/Marnie"
+            },
+            {
+              "id": "wiki-261",
+              "title": "Sebastian",
+              "source_url": "https://stardewvalleywiki.com/Sebastian"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.944847956559586,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-345",
+            "wiki-1872",
+            "wiki-3735",
+            "wiki-5777",
+            "wiki-1493",
+            "wiki-15341",
+            "wiki-209",
+            "wiki-8796",
+            "wiki-9764",
+            "wiki-4842"
+          ],
+          "query_details": {
+            "original": "How do I harvest a giant pumpkin, and can I leave it there through winter?",
+            "normalized": "How do I harvest a giant pumpkin, and can I leave it there through winter?",
+            "retrieval_text": "harvest a giant pumpkin and leave it there through winter",
+            "removed_question_terms": [
+              "can",
+              "do",
+              "how",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [
+              {
+                "term": "crops",
+                "rule": "harvest-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Crops"
+              },
+              {
+                "term": "growth",
+                "rule": "harvest-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Crops"
+              }
+            ],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "giant",
+              "harvest",
+              "leav",
+              "pumpkin",
+              "through",
+              "winter"
+            ],
+            "executed": "(contents:through)^1.0 (contents:harvest)^1.0 (contents:giant)^1.0 (contents:winter)^1.0 (contents:growth)^0.35 (contents:leav)^1.0 (contents:pumpkin)^1.0 (contents:crop)^0.35"
+          },
+          "hits": [
+            {
+              "id": "wiki-345",
+              "title": "Crops",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Crops&oldid=193979"
+            },
+            {
+              "id": "wiki-1872",
+              "title": "Pumpkin",
+              "source_url": "https://stardewvalleywiki.com/Pumpkin"
+            },
+            {
+              "id": "wiki-3735",
+              "title": "Pumpkin Seeds",
+              "source_url": "https://stardewvalleywiki.com/Pumpkin_Seeds"
+            },
+            {
+              "id": "wiki-5777",
+              "title": "Junimo Hut",
+              "source_url": "https://stardewvalleywiki.com/Junimo_Hut"
+            },
+            {
+              "id": "wiki-1493",
+              "title": "Festivals",
+              "source_url": "https://stardewvalleywiki.com/Festivals"
+            },
+            {
+              "id": "wiki-15341",
+              "title": "Giant Stump",
+              "source_url": "https://stardewvalleywiki.com/Giant_Stump"
+            },
+            {
+              "id": "wiki-209",
+              "title": "Quests",
+              "source_url": "https://stardewvalleywiki.com/Quests"
+            },
+            {
+              "id": "wiki-8796",
+              "title": "Secret Notes",
+              "source_url": "https://stardewvalleywiki.com/Secret_Notes"
+            },
+            {
+              "id": "wiki-9764",
+              "title": "Tea Bush",
+              "source_url": "https://stardewvalleywiki.com/Tea_Bush"
+            },
+            {
+              "id": "wiki-4842",
+              "title": "Mushroom Tree",
+              "source_url": "https://stardewvalleywiki.com/Mushroom_Tree"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "crops-06",
+      "query": "Can I plant fruit tree saplings on the tiles around the edge of the greenhouse?",
+      "topic": "crops",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-1368",
+            "wiki-16953",
+            "wiki-11812",
+            "wiki-11810",
+            "wiki-3594",
+            "wiki-3595",
+            "wiki-3596",
+            "wiki-3597",
+            "wiki-3598",
+            "wiki-3593"
+          ],
+          "query_details": {
+            "original": "Can I plant fruit tree saplings on the tiles around the edge of the greenhouse?",
+            "normalized": "Can I plant fruit tree saplings on the tiles around the edge of the greenhouse?",
+            "retrieval_text": "plant fruit tree saplings on the tiles around the edge of the greenhouse",
+            "removed_question_terms": [
+              "can",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "around",
+              "edg",
+              "fruit",
+              "greenhous",
+              "plant",
+              "sapl",
+              "tile",
+              "tree"
+            ],
+            "executed": "(contents:greenhous)^1.0 (contents:fruit)^1.0 (contents:plant)^1.0 (contents:tile)^1.0 (contents:tree)^1.0 (contents:edg)^1.0 (contents:around)^1.0 (contents:sapl)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-1368",
+              "title": "Greenhouse",
+              "source_url": "https://stardewvalleywiki.com/Greenhouse"
+            },
+            {
+              "id": "wiki-16953",
+              "title": "Fruit Trees",
+              "source_url": "https://stardewvalleywiki.com/Fruit_Trees"
+            },
+            {
+              "id": "wiki-11812",
+              "title": "Mango Tree",
+              "source_url": "https://stardewvalleywiki.com/Mango_Tree"
+            },
+            {
+              "id": "wiki-11810",
+              "title": "Banana Tree",
+              "source_url": "https://stardewvalleywiki.com/Banana_Tree"
+            },
+            {
+              "id": "wiki-3594",
+              "title": "Cherry Tree",
+              "source_url": "https://stardewvalleywiki.com/Cherry_Tree"
+            },
+            {
+              "id": "wiki-3595",
+              "title": "Orange Tree",
+              "source_url": "https://stardewvalleywiki.com/Orange_Tree"
+            },
+            {
+              "id": "wiki-3596",
+              "title": "Pomegranate Tree",
+              "source_url": "https://stardewvalleywiki.com/Pomegranate_Tree"
+            },
+            {
+              "id": "wiki-3597",
+              "title": "Apple Tree",
+              "source_url": "https://stardewvalleywiki.com/Apple_Tree"
+            },
+            {
+              "id": "wiki-3598",
+              "title": "Peach Tree",
+              "source_url": "https://stardewvalleywiki.com/Peach_Tree"
+            },
+            {
+              "id": "wiki-3593",
+              "title": "Apricot Tree",
+              "source_url": "https://stardewvalleywiki.com/Apricot_Tree"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-1368",
+            "wiki-16953",
+            "wiki-11812",
+            "wiki-11810",
+            "wiki-3594",
+            "wiki-3595",
+            "wiki-3596",
+            "wiki-3597",
+            "wiki-3598",
+            "wiki-3593"
+          ],
+          "query_details": {
+            "original": "Can I plant fruit tree saplings on the tiles around the edge of the greenhouse?",
+            "normalized": "Can I plant fruit tree saplings on the tiles around the edge of the greenhouse?",
+            "retrieval_text": "plant fruit tree saplings on the tiles around the edge of the greenhouse",
+            "removed_question_terms": [
+              "can",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [
+              {
+                "term": "crops",
+                "rule": "harvest-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Crops"
+              },
+              {
+                "term": "growth",
+                "rule": "harvest-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Crops"
+              },
+              {
+                "term": "pantry",
+                "rule": "greenhouse-unlock",
+                "source": "Domain terminology: Stardew Valley Wiki / Pantry"
+              },
+              {
+                "term": "bundles",
+                "rule": "greenhouse-unlock",
+                "source": "Domain terminology: Stardew Valley Wiki / Pantry"
+              }
+            ],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "around",
+              "edg",
+              "fruit",
+              "greenhous",
+              "plant",
+              "sapl",
+              "tile",
+              "tree"
+            ],
+            "executed": "(contents:greenhous)^1.0 (contents:fruit)^1.0 (contents:pantri)^0.35 (contents:plant)^1.0 (contents:bundl)^0.35 (contents:tile)^1.0 (contents:tree)^1.0 (contents:edg)^1.0 (contents:growth)^0.35 (contents:around)^1.0 (contents:crop)^0.35 (contents:sapl)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-1368",
+              "title": "Greenhouse",
+              "source_url": "https://stardewvalleywiki.com/Greenhouse"
+            },
+            {
+              "id": "wiki-16953",
+              "title": "Fruit Trees",
+              "source_url": "https://stardewvalleywiki.com/Fruit_Trees"
+            },
+            {
+              "id": "wiki-11812",
+              "title": "Mango Tree",
+              "source_url": "https://stardewvalleywiki.com/Mango_Tree"
+            },
+            {
+              "id": "wiki-11810",
+              "title": "Banana Tree",
+              "source_url": "https://stardewvalleywiki.com/Banana_Tree"
+            },
+            {
+              "id": "wiki-3594",
+              "title": "Cherry Tree",
+              "source_url": "https://stardewvalleywiki.com/Cherry_Tree"
+            },
+            {
+              "id": "wiki-3595",
+              "title": "Orange Tree",
+              "source_url": "https://stardewvalleywiki.com/Orange_Tree"
+            },
+            {
+              "id": "wiki-3596",
+              "title": "Pomegranate Tree",
+              "source_url": "https://stardewvalleywiki.com/Pomegranate_Tree"
+            },
+            {
+              "id": "wiki-3597",
+              "title": "Apple Tree",
+              "source_url": "https://stardewvalleywiki.com/Apple_Tree"
+            },
+            {
+              "id": "wiki-3598",
+              "title": "Peach Tree",
+              "source_url": "https://stardewvalleywiki.com/Peach_Tree"
+            },
+            {
+              "id": "wiki-3593",
+              "title": "Apricot Tree",
+              "source_url": "https://stardewvalleywiki.com/Apricot_Tree"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fishing-03",
+      "query": "How can I catch a catfish in my first spring with a low fishing level?",
+      "topic": "fishing",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.8659083012116382,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-3029",
+            "wiki-5992",
+            "wiki-208",
+            "wiki-16533",
+            "wiki-15009",
+            "wiki-293",
+            "wiki-13231",
+            "wiki-2489",
+            "wiki-5655",
+            "wiki-283"
+          ],
+          "query_details": {
+            "original": "How can I catch a catfish in my first spring with a low fishing level?",
+            "normalized": "How can I catch a catfish in my first spring with a low fishing level?",
+            "retrieval_text": "catch a catfish in first spring with a low fishing level",
+            "removed_question_terms": [
+              "can",
+              "how",
+              "i",
+              "my"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "catch",
+              "catfish",
+              "first",
+              "fish",
+              "level",
+              "low",
+              "spring"
+            ],
+            "executed": "(contents:spring)^1.0 (contents:level)^1.0 (contents:low)^1.0 (contents:fish)^1.0 (contents:catch)^1.0 (contents:first)^1.0 (contents:catfish)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-3029",
+              "title": "Fish Shop",
+              "source_url": "https://stardewvalleywiki.com/Fish_Shop"
+            },
+            {
+              "id": "wiki-5992",
+              "title": "Fishing Strategy",
+              "source_url": "https://stardewvalleywiki.com/Fishing_Strategy"
+            },
+            {
+              "id": "wiki-208",
+              "title": "Fish",
+              "source_url": "https://stardewvalleywiki.com/Fish"
+            },
+            {
+              "id": "wiki-16533",
+              "title": "Targeted Bait",
+              "source_url": "https://stardewvalleywiki.com/Targeted_Bait"
+            },
+            {
+              "id": "wiki-15009",
+              "title": "Trout Derby",
+              "source_url": "https://stardewvalleywiki.com/Trout_Derby"
+            },
+            {
+              "id": "wiki-293",
+              "title": "Willy",
+              "source_url": "https://stardewvalleywiki.com/Willy"
+            },
+            {
+              "id": "wiki-13231",
+              "title": "Copper Bar",
+              "source_url": "https://stardewvalleywiki.com/Copper_Bar"
+            },
+            {
+              "id": "wiki-2489",
+              "title": "Catfish",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Catfish&oldid=194361"
+            },
+            {
+              "id": "wiki-5655",
+              "title": "Garbage Can",
+              "source_url": "https://stardewvalleywiki.com/Garbage_Can"
+            },
+            {
+              "id": "wiki-283",
+              "title": "Linus",
+              "source_url": "https://stardewvalleywiki.com/Linus"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.8659083012116382,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-3029",
+            "wiki-5992",
+            "wiki-208",
+            "wiki-16533",
+            "wiki-15009",
+            "wiki-293",
+            "wiki-13231",
+            "wiki-2489",
+            "wiki-5655",
+            "wiki-283"
+          ],
+          "query_details": {
+            "original": "How can I catch a catfish in my first spring with a low fishing level?",
+            "normalized": "How can I catch a catfish in my first spring with a low fishing level?",
+            "retrieval_text": "catch a catfish in first spring with a low fishing level",
+            "removed_question_terms": [
+              "can",
+              "how",
+              "i",
+              "my"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "catch",
+              "catfish",
+              "first",
+              "fish",
+              "level",
+              "low",
+              "spring"
+            ],
+            "executed": "(contents:spring)^1.0 (contents:level)^1.0 (contents:low)^1.0 (contents:fish)^1.0 (contents:catch)^1.0 (contents:first)^1.0 (contents:catfish)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-3029",
+              "title": "Fish Shop",
+              "source_url": "https://stardewvalleywiki.com/Fish_Shop"
+            },
+            {
+              "id": "wiki-5992",
+              "title": "Fishing Strategy",
+              "source_url": "https://stardewvalleywiki.com/Fishing_Strategy"
+            },
+            {
+              "id": "wiki-208",
+              "title": "Fish",
+              "source_url": "https://stardewvalleywiki.com/Fish"
+            },
+            {
+              "id": "wiki-16533",
+              "title": "Targeted Bait",
+              "source_url": "https://stardewvalleywiki.com/Targeted_Bait"
+            },
+            {
+              "id": "wiki-15009",
+              "title": "Trout Derby",
+              "source_url": "https://stardewvalleywiki.com/Trout_Derby"
+            },
+            {
+              "id": "wiki-293",
+              "title": "Willy",
+              "source_url": "https://stardewvalleywiki.com/Willy"
+            },
+            {
+              "id": "wiki-13231",
+              "title": "Copper Bar",
+              "source_url": "https://stardewvalleywiki.com/Copper_Bar"
+            },
+            {
+              "id": "wiki-2489",
+              "title": "Catfish",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Catfish&oldid=194361"
+            },
+            {
+              "id": "wiki-5655",
+              "title": "Garbage Can",
+              "source_url": "https://stardewvalleywiki.com/Garbage_Can"
+            },
+            {
+              "id": "wiki-283",
+              "title": "Linus",
+              "source_url": "https://stardewvalleywiki.com/Linus"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fishing-04",
+      "query": "When and where can I get a walleye for the Community Center?",
+      "topic": "fishing",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.8213137146137828,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-2981",
+            "wiki-527",
+            "wiki-1974",
+            "wiki-6216",
+            "wiki-1574",
+            "wiki-2207",
+            "wiki-5595",
+            "wiki-282",
+            "wiki-15933",
+            "wiki-6073"
+          ],
+          "query_details": {
+            "original": "When and where can I get a walleye for the Community Center?",
+            "normalized": "When and where can I get a walleye for the Community Center?",
+            "retrieval_text": "and a walleye for the Community Center",
+            "removed_question_terms": [
+              "can",
+              "get",
+              "i",
+              "when",
+              "where"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "center",
+              "commun",
+              "walley"
+            ],
+            "executed": "(contents:walley)^1.0 (contents:center)^1.0 (contents:commun)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-2981",
+              "title": "The Mountain",
+              "source_url": "https://stardewvalleywiki.com/The_Mountain"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-1974",
+              "title": "Pelican Town",
+              "source_url": "https://stardewvalleywiki.com/Pelican_Town"
+            },
+            {
+              "id": "wiki-6216",
+              "title": "Community Center",
+              "source_url": "https://stardewvalleywiki.com/Community_Center"
+            },
+            {
+              "id": "wiki-1574",
+              "title": "Junimos",
+              "source_url": "https://stardewvalleywiki.com/Junimos"
+            },
+            {
+              "id": "wiki-2207",
+              "title": "Joja Community Development Form",
+              "source_url": "https://stardewvalleywiki.com/Joja_Community_Development_Form"
+            },
+            {
+              "id": "wiki-5595",
+              "title": "JojaMart",
+              "source_url": "https://stardewvalleywiki.com/JojaMart"
+            },
+            {
+              "id": "wiki-282",
+              "title": "Lewis",
+              "source_url": "https://stardewvalleywiki.com/Lewis"
+            },
+            {
+              "id": "wiki-15933",
+              "title": "'Community Center'",
+              "source_url": "https://stardewvalleywiki.com/'Community_Center'"
+            },
+            {
+              "id": "wiki-6073",
+              "title": "Shop Schedules",
+              "source_url": "https://stardewvalleywiki.com/Shop_Schedules"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.7939234660462212,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-2981",
+            "wiki-527",
+            "wiki-6216",
+            "wiki-1574",
+            "wiki-1974",
+            "wiki-2207",
+            "wiki-5595",
+            "wiki-6073",
+            "wiki-282",
+            "wiki-15933"
+          ],
+          "query_details": {
+            "original": "When and where can I get a walleye for the Community Center?",
+            "normalized": "When and where can I get a walleye for the Community Center?",
+            "retrieval_text": "and a walleye for the Community Center",
+            "removed_question_terms": [
+              "can",
+              "get",
+              "i",
+              "when",
+              "where"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [
+              {
+                "term": "bundles",
+                "rule": "bundle-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Bundles"
+              }
+            ],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "center",
+              "commun",
+              "walley"
+            ],
+            "executed": "(contents:walley)^1.0 (contents:center)^1.0 (contents:bundl)^0.35 (contents:commun)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-2981",
+              "title": "The Mountain",
+              "source_url": "https://stardewvalleywiki.com/The_Mountain"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-6216",
+              "title": "Community Center",
+              "source_url": "https://stardewvalleywiki.com/Community_Center"
+            },
+            {
+              "id": "wiki-1574",
+              "title": "Junimos",
+              "source_url": "https://stardewvalleywiki.com/Junimos"
+            },
+            {
+              "id": "wiki-1974",
+              "title": "Pelican Town",
+              "source_url": "https://stardewvalleywiki.com/Pelican_Town"
+            },
+            {
+              "id": "wiki-2207",
+              "title": "Joja Community Development Form",
+              "source_url": "https://stardewvalleywiki.com/Joja_Community_Development_Form"
+            },
+            {
+              "id": "wiki-5595",
+              "title": "JojaMart",
+              "source_url": "https://stardewvalleywiki.com/JojaMart"
+            },
+            {
+              "id": "wiki-6073",
+              "title": "Shop Schedules",
+              "source_url": "https://stardewvalleywiki.com/Shop_Schedules"
+            },
+            {
+              "id": "wiki-282",
+              "title": "Lewis",
+              "source_url": "https://stardewvalleywiki.com/Lewis"
+            },
+            {
+              "id": "wiki-15933",
+              "title": "'Community Center'",
+              "source_url": "https://stardewvalleywiki.com/'Community_Center'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fishing-05",
+      "query": "I only have a few crab pots and some bait. Does it matter whether I put the pots in the ocean or a river?",
+      "topic": "fishing",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.8161765161371805,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-3394",
+            "wiki-6138",
+            "wiki-208",
+            "wiki-527",
+            "wiki-293",
+            "wiki-14812",
+            "wiki-1517",
+            "wiki-15003",
+            "wiki-12349",
+            "wiki-14938"
+          ],
+          "query_details": {
+            "original": "I only have a few crab pots and some bait. Does it matter whether I put the pots in the ocean or a river?",
+            "normalized": "I only have a few crab pots and some bait. Does it matter whether I put the pots in the ocean or a river?",
+            "retrieval_text": "only have a few crab pots and some bait it matter whether put the pots in the ocean or a river",
+            "removed_question_terms": [
+              "does",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "bait",
+              "crab",
+              "few",
+              "have",
+              "matter",
+              "ocean",
+              "onli",
+              "pot",
+              "put",
+              "river",
+              "some",
+              "whether"
+            ],
+            "executed": "(contents:some)^1.0 (contents:bait)^1.0 (contents:ocean)^1.0 (contents:pot)^1.0 (contents:whether)^1.0 (contents:have)^1.0 (contents:onli)^1.0 (contents:few)^1.0 (contents:river)^1.0 (contents:matter)^1.0 (contents:crab)^1.0 (contents:put)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-3394",
+              "title": "Livin' Off The Land",
+              "source_url": "https://stardewvalleywiki.com/Livin'_Off_The_Land"
+            },
+            {
+              "id": "wiki-6138",
+              "title": "Crab Pot",
+              "source_url": "https://stardewvalleywiki.com/Crab_Pot"
+            },
+            {
+              "id": "wiki-208",
+              "title": "Fish",
+              "source_url": "https://stardewvalleywiki.com/Fish"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-293",
+              "title": "Willy",
+              "source_url": "https://stardewvalleywiki.com/Willy"
+            },
+            {
+              "id": "wiki-14812",
+              "title": "Sea Jelly",
+              "source_url": "https://stardewvalleywiki.com/Sea_Jelly"
+            },
+            {
+              "id": "wiki-1517",
+              "title": "Fishing",
+              "source_url": "https://stardewvalleywiki.com/Fishing"
+            },
+            {
+              "id": "wiki-15003",
+              "title": "SquidFest",
+              "source_url": "https://stardewvalleywiki.com/SquidFest"
+            },
+            {
+              "id": "wiki-12349",
+              "title": "Remixed Bundles",
+              "source_url": "https://stardewvalleywiki.com/Remixed_Bundles"
+            },
+            {
+              "id": "wiki-14938",
+              "title": "Bookseller",
+              "source_url": "https://stardewvalleywiki.com/Bookseller"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.8161765161371805,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-3394",
+            "wiki-6138",
+            "wiki-208",
+            "wiki-527",
+            "wiki-293",
+            "wiki-14812",
+            "wiki-1517",
+            "wiki-15003",
+            "wiki-12349",
+            "wiki-14938"
+          ],
+          "query_details": {
+            "original": "I only have a few crab pots and some bait. Does it matter whether I put the pots in the ocean or a river?",
+            "normalized": "I only have a few crab pots and some bait. Does it matter whether I put the pots in the ocean or a river?",
+            "retrieval_text": "only have a few crab pots and some bait it matter whether put the pots in the ocean or a river",
+            "removed_question_terms": [
+              "does",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "bait",
+              "crab",
+              "few",
+              "have",
+              "matter",
+              "ocean",
+              "onli",
+              "pot",
+              "put",
+              "river",
+              "some",
+              "whether"
+            ],
+            "executed": "(contents:some)^1.0 (contents:bait)^1.0 (contents:ocean)^1.0 (contents:pot)^1.0 (contents:whether)^1.0 (contents:have)^1.0 (contents:onli)^1.0 (contents:few)^1.0 (contents:river)^1.0 (contents:matter)^1.0 (contents:crab)^1.0 (contents:put)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-3394",
+              "title": "Livin' Off The Land",
+              "source_url": "https://stardewvalleywiki.com/Livin'_Off_The_Land"
+            },
+            {
+              "id": "wiki-6138",
+              "title": "Crab Pot",
+              "source_url": "https://stardewvalleywiki.com/Crab_Pot"
+            },
+            {
+              "id": "wiki-208",
+              "title": "Fish",
+              "source_url": "https://stardewvalleywiki.com/Fish"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-293",
+              "title": "Willy",
+              "source_url": "https://stardewvalleywiki.com/Willy"
+            },
+            {
+              "id": "wiki-14812",
+              "title": "Sea Jelly",
+              "source_url": "https://stardewvalleywiki.com/Sea_Jelly"
+            },
+            {
+              "id": "wiki-1517",
+              "title": "Fishing",
+              "source_url": "https://stardewvalleywiki.com/Fishing"
+            },
+            {
+              "id": "wiki-15003",
+              "title": "SquidFest",
+              "source_url": "https://stardewvalleywiki.com/SquidFest"
+            },
+            {
+              "id": "wiki-12349",
+              "title": "Remixed Bundles",
+              "source_url": "https://stardewvalleywiki.com/Remixed_Bundles"
+            },
+            {
+              "id": "wiki-14938",
+              "title": "Bookseller",
+              "source_url": "https://stardewvalleywiki.com/Bookseller"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fishing-06",
+      "query": "What game version lets me put the Legend in a fish pond?",
+      "topic": "fishing",
+      "methods": {
+        "bm25": {
+          "mrr": 0.5,
+          "ndcg": 0.6240505200038378,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-6216",
+            "wiki-1742",
+            "wiki-2964",
+            "wiki-208",
+            "wiki-2500",
+            "wiki-1546",
+            "wiki-12411",
+            "wiki-209",
+            "wiki-7803",
+            "wiki-11697"
+          ],
+          "query_details": {
+            "original": "What game version lets me put the Legend in a fish pond?",
+            "normalized": "What game version lets me put the Legend in a fish pond?",
+            "retrieval_text": "game version lets put the Legend in a fish pond",
+            "removed_question_terms": [
+              "me",
+              "what"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "fish",
+              "game",
+              "legend",
+              "let",
+              "pond",
+              "put",
+              "version"
+            ],
+            "executed": "(contents:pond)^1.0 (contents:game)^1.0 (contents:legend)^1.0 (contents:fish)^1.0 (contents:let)^1.0 (contents:version)^1.0 (contents:put)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-6216",
+              "title": "Community Center",
+              "source_url": "https://stardewvalleywiki.com/Community_Center"
+            },
+            {
+              "id": "wiki-1742",
+              "title": "Version History",
+              "source_url": "https://stardewvalleywiki.com/Version_History"
+            },
+            {
+              "id": "wiki-2964",
+              "title": "Secrets",
+              "source_url": "https://stardewvalleywiki.com/Secrets"
+            },
+            {
+              "id": "wiki-208",
+              "title": "Fish",
+              "source_url": "https://stardewvalleywiki.com/Fish"
+            },
+            {
+              "id": "wiki-2500",
+              "title": "Legend",
+              "source_url": "https://stardewvalleywiki.com/Legend"
+            },
+            {
+              "id": "wiki-1546",
+              "title": "Luau",
+              "source_url": "https://stardewvalleywiki.com/Luau"
+            },
+            {
+              "id": "wiki-12411",
+              "title": "Legend II",
+              "source_url": "https://stardewvalleywiki.com/Legend_II"
+            },
+            {
+              "id": "wiki-209",
+              "title": "Quests",
+              "source_url": "https://stardewvalleywiki.com/Quests"
+            },
+            {
+              "id": "wiki-7803",
+              "title": "Multiplayer",
+              "source_url": "https://stardewvalleywiki.com/Multiplayer"
+            },
+            {
+              "id": "wiki-11697",
+              "title": "Qi's Walnut Room",
+              "source_url": "https://stardewvalleywiki.com/Qi's_Walnut_Room"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 0.5,
+          "ndcg": 0.6240505200038378,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-6216",
+            "wiki-1742",
+            "wiki-2964",
+            "wiki-208",
+            "wiki-2500",
+            "wiki-1546",
+            "wiki-12411",
+            "wiki-209",
+            "wiki-7803",
+            "wiki-11697"
+          ],
+          "query_details": {
+            "original": "What game version lets me put the Legend in a fish pond?",
+            "normalized": "What game version lets me put the Legend in a fish pond?",
+            "retrieval_text": "game version lets put the Legend in a fish pond",
+            "removed_question_terms": [
+              "me",
+              "what"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "fish",
+              "game",
+              "legend",
+              "let",
+              "pond",
+              "put",
+              "version"
+            ],
+            "executed": "(contents:pond)^1.0 (contents:game)^1.0 (contents:legend)^1.0 (contents:fish)^1.0 (contents:let)^1.0 (contents:version)^1.0 (contents:put)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-6216",
+              "title": "Community Center",
+              "source_url": "https://stardewvalleywiki.com/Community_Center"
+            },
+            {
+              "id": "wiki-1742",
+              "title": "Version History",
+              "source_url": "https://stardewvalleywiki.com/Version_History"
+            },
+            {
+              "id": "wiki-2964",
+              "title": "Secrets",
+              "source_url": "https://stardewvalleywiki.com/Secrets"
+            },
+            {
+              "id": "wiki-208",
+              "title": "Fish",
+              "source_url": "https://stardewvalleywiki.com/Fish"
+            },
+            {
+              "id": "wiki-2500",
+              "title": "Legend",
+              "source_url": "https://stardewvalleywiki.com/Legend"
+            },
+            {
+              "id": "wiki-1546",
+              "title": "Luau",
+              "source_url": "https://stardewvalleywiki.com/Luau"
+            },
+            {
+              "id": "wiki-12411",
+              "title": "Legend II",
+              "source_url": "https://stardewvalleywiki.com/Legend_II"
+            },
+            {
+              "id": "wiki-209",
+              "title": "Quests",
+              "source_url": "https://stardewvalleywiki.com/Quests"
+            },
+            {
+              "id": "wiki-7803",
+              "title": "Multiplayer",
+              "source_url": "https://stardewvalleywiki.com/Multiplayer"
+            },
+            {
+              "id": "wiki-11697",
+              "title": "Qi's Walnut Room",
+              "source_url": "https://stardewvalleywiki.com/Qi's_Walnut_Room"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bundles-03",
+      "query": "How can I get the red cabbage for the Dye Bundle in year one?",
+      "topic": "bundles",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.8844882284747542,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-1847",
+            "wiki-4054",
+            "wiki-2094",
+            "wiki-2582",
+            "wiki-527",
+            "wiki-2623",
+            "wiki-2595",
+            "wiki-1841",
+            "wiki-6234",
+            "wiki-12349"
+          ],
+          "query_details": {
+            "original": "How can I get the red cabbage for the Dye Bundle in year one?",
+            "normalized": "How can I get the red cabbage for the Dye Bundle in year one?",
+            "retrieval_text": "the red cabbage for the Dye Bundle in year one",
+            "removed_question_terms": [
+              "can",
+              "get",
+              "how",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "bundl",
+              "cabbag",
+              "dye",
+              "on",
+              "red",
+              "year"
+            ],
+            "executed": "(contents:cabbag)^1.0 (contents:red)^1.0 (contents:dye)^1.0 (contents:year)^1.0 (contents:bundl)^1.0 (contents:on)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-1847",
+              "title": "Red Cabbage",
+              "source_url": "https://stardewvalleywiki.com/Red_Cabbage"
+            },
+            {
+              "id": "wiki-4054",
+              "title": "Red Cabbage Seeds",
+              "source_url": "https://stardewvalleywiki.com/Red_Cabbage_Seeds"
+            },
+            {
+              "id": "wiki-2094",
+              "title": "Mayonnaise",
+              "source_url": "https://stardewvalleywiki.com/Mayonnaise"
+            },
+            {
+              "id": "wiki-2582",
+              "title": "Fish Taco",
+              "source_url": "https://stardewvalleywiki.com/Fish_Taco"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-2623",
+              "title": "Red Plate",
+              "source_url": "https://stardewvalleywiki.com/Red_Plate"
+            },
+            {
+              "id": "wiki-2595",
+              "title": "Coleslaw",
+              "source_url": "https://stardewvalleywiki.com/Coleslaw"
+            },
+            {
+              "id": "wiki-1841",
+              "title": "Radish",
+              "source_url": "https://stardewvalleywiki.com/Radish"
+            },
+            {
+              "id": "wiki-6234",
+              "title": "Traveling Cart",
+              "source_url": "https://stardewvalleywiki.com/Traveling_Cart"
+            },
+            {
+              "id": "wiki-12349",
+              "title": "Remixed Bundles",
+              "source_url": "https://stardewvalleywiki.com/Remixed_Bundles"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.8844882284747542,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-1847",
+            "wiki-4054",
+            "wiki-2094",
+            "wiki-2582",
+            "wiki-527",
+            "wiki-2623",
+            "wiki-2595",
+            "wiki-1841",
+            "wiki-6234",
+            "wiki-12349"
+          ],
+          "query_details": {
+            "original": "How can I get the red cabbage for the Dye Bundle in year one?",
+            "normalized": "How can I get the red cabbage for the Dye Bundle in year one?",
+            "retrieval_text": "the red cabbage for the Dye Bundle in year one",
+            "removed_question_terms": [
+              "can",
+              "get",
+              "how",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "bundl",
+              "cabbag",
+              "dye",
+              "on",
+              "red",
+              "year"
+            ],
+            "executed": "(contents:cabbag)^1.0 (contents:red)^1.0 (contents:dye)^1.0 (contents:year)^1.0 (contents:bundl)^1.0 (contents:on)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-1847",
+              "title": "Red Cabbage",
+              "source_url": "https://stardewvalleywiki.com/Red_Cabbage"
+            },
+            {
+              "id": "wiki-4054",
+              "title": "Red Cabbage Seeds",
+              "source_url": "https://stardewvalleywiki.com/Red_Cabbage_Seeds"
+            },
+            {
+              "id": "wiki-2094",
+              "title": "Mayonnaise",
+              "source_url": "https://stardewvalleywiki.com/Mayonnaise"
+            },
+            {
+              "id": "wiki-2582",
+              "title": "Fish Taco",
+              "source_url": "https://stardewvalleywiki.com/Fish_Taco"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-2623",
+              "title": "Red Plate",
+              "source_url": "https://stardewvalleywiki.com/Red_Plate"
+            },
+            {
+              "id": "wiki-2595",
+              "title": "Coleslaw",
+              "source_url": "https://stardewvalleywiki.com/Coleslaw"
+            },
+            {
+              "id": "wiki-1841",
+              "title": "Radish",
+              "source_url": "https://stardewvalleywiki.com/Radish"
+            },
+            {
+              "id": "wiki-6234",
+              "title": "Traveling Cart",
+              "source_url": "https://stardewvalleywiki.com/Traveling_Cart"
+            },
+            {
+              "id": "wiki-12349",
+              "title": "Remixed Bundles",
+              "source_url": "https://stardewvalleywiki.com/Remixed_Bundles"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bundles-04",
+      "query": "Can I donate another copy of an item I've already put in the Animal Bundle?",
+      "topic": "bundles",
+      "methods": {
+        "bm25": {
+          "mrr": 0.0,
+          "ndcg": 0.0,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": false,
+          "ranking": [
+            "wiki-11628",
+            "wiki-1459",
+            "wiki-3394",
+            "wiki-273",
+            "wiki-1742",
+            "wiki-6170",
+            "wiki-1931",
+            "wiki-5485",
+            "wiki-3980",
+            "wiki-13764"
+          ],
+          "query_details": {
+            "original": "Can I donate another copy of an item I've already put in the Animal Bundle?",
+            "normalized": "Can I donate another copy of an item I've already put in the Animal Bundle?",
+            "retrieval_text": "donate another copy of an item I've already put in the Animal Bundle",
+            "removed_question_terms": [
+              "can",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "alreadi",
+              "anim",
+              "anoth",
+              "bundl",
+              "copi",
+              "donat",
+              "i'v",
+              "item",
+              "put"
+            ],
+            "executed": "(contents:item)^1.0 (contents:donat)^1.0 (contents:alreadi)^1.0 (contents:bundl)^1.0 (contents:i'v)^1.0 (contents:copi)^1.0 (contents:anim)^1.0 (contents:anoth)^1.0 (contents:put)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-11628",
+              "title": "Island Field Office",
+              "source_url": "https://stardewvalleywiki.com/Island_Field_Office"
+            },
+            {
+              "id": "wiki-1459",
+              "title": "Saves",
+              "source_url": "https://stardewvalleywiki.com/Saves"
+            },
+            {
+              "id": "wiki-3394",
+              "title": "Livin' Off The Land",
+              "source_url": "https://stardewvalleywiki.com/Livin'_Off_The_Land"
+            },
+            {
+              "id": "wiki-273",
+              "title": "Emily",
+              "source_url": "https://stardewvalleywiki.com/Emily"
+            },
+            {
+              "id": "wiki-1742",
+              "title": "Version History",
+              "source_url": "https://stardewvalleywiki.com/Version_History"
+            },
+            {
+              "id": "wiki-6170",
+              "title": "Console Version History",
+              "source_url": "https://stardewvalleywiki.com/Console_Version_History"
+            },
+            {
+              "id": "wiki-1931",
+              "title": "Dinosaur Egg",
+              "source_url": "https://stardewvalleywiki.com/Dinosaur_Egg"
+            },
+            {
+              "id": "wiki-5485",
+              "title": "Lost Books",
+              "source_url": "https://stardewvalleywiki.com/Lost_Books"
+            },
+            {
+              "id": "wiki-3980",
+              "title": "Random Events",
+              "source_url": "https://stardewvalleywiki.com/Random_Events"
+            },
+            {
+              "id": "wiki-13764",
+              "title": "Letters",
+              "source_url": "https://stardewvalleywiki.com/Letters"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 0.0,
+          "ndcg": 0.0,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": false,
+          "ranking": [
+            "wiki-11628",
+            "wiki-1459",
+            "wiki-3394",
+            "wiki-273",
+            "wiki-1742",
+            "wiki-6170",
+            "wiki-1931",
+            "wiki-5485",
+            "wiki-3980",
+            "wiki-13764"
+          ],
+          "query_details": {
+            "original": "Can I donate another copy of an item I've already put in the Animal Bundle?",
+            "normalized": "Can I donate another copy of an item I've already put in the Animal Bundle?",
+            "retrieval_text": "donate another copy of an item I've already put in the Animal Bundle",
+            "removed_question_terms": [
+              "can",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "alreadi",
+              "anim",
+              "anoth",
+              "bundl",
+              "copi",
+              "donat",
+              "i'v",
+              "item",
+              "put"
+            ],
+            "executed": "(contents:item)^1.0 (contents:donat)^1.0 (contents:alreadi)^1.0 (contents:bundl)^1.0 (contents:i'v)^1.0 (contents:copi)^1.0 (contents:anim)^1.0 (contents:anoth)^1.0 (contents:put)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-11628",
+              "title": "Island Field Office",
+              "source_url": "https://stardewvalleywiki.com/Island_Field_Office"
+            },
+            {
+              "id": "wiki-1459",
+              "title": "Saves",
+              "source_url": "https://stardewvalleywiki.com/Saves"
+            },
+            {
+              "id": "wiki-3394",
+              "title": "Livin' Off The Land",
+              "source_url": "https://stardewvalleywiki.com/Livin'_Off_The_Land"
+            },
+            {
+              "id": "wiki-273",
+              "title": "Emily",
+              "source_url": "https://stardewvalleywiki.com/Emily"
+            },
+            {
+              "id": "wiki-1742",
+              "title": "Version History",
+              "source_url": "https://stardewvalleywiki.com/Version_History"
+            },
+            {
+              "id": "wiki-6170",
+              "title": "Console Version History",
+              "source_url": "https://stardewvalleywiki.com/Console_Version_History"
+            },
+            {
+              "id": "wiki-1931",
+              "title": "Dinosaur Egg",
+              "source_url": "https://stardewvalleywiki.com/Dinosaur_Egg"
+            },
+            {
+              "id": "wiki-5485",
+              "title": "Lost Books",
+              "source_url": "https://stardewvalleywiki.com/Lost_Books"
+            },
+            {
+              "id": "wiki-3980",
+              "title": "Random Events",
+              "source_url": "https://stardewvalleywiki.com/Random_Events"
+            },
+            {
+              "id": "wiki-13764",
+              "title": "Letters",
+              "source_url": "https://stardewvalleywiki.com/Letters"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bundles-05",
+      "query": "What can I turn in for the Missing Bundle after I finish the Community Center?",
+      "topic": "bundles",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-527",
+            "wiki-6216",
+            "wiki-5803",
+            "wiki-5595",
+            "wiki-2207",
+            "wiki-1574",
+            "wiki-3980",
+            "wiki-1742",
+            "wiki-289",
+            "wiki-280"
+          ],
+          "query_details": {
+            "original": "What can I turn in for the Missing Bundle after I finish the Community Center?",
+            "normalized": "What can I turn in for the Missing Bundle after I finish the Community Center?",
+            "retrieval_text": "turn in for the Missing Bundle after finish the Community Center",
+            "removed_question_terms": [
+              "can",
+              "i",
+              "what"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "after",
+              "bundl",
+              "center",
+              "commun",
+              "finish",
+              "miss",
+              "turn"
+            ],
+            "executed": "(contents:center)^1.0 (contents:bundl)^1.0 (contents:commun)^1.0 (contents:finish)^1.0 (contents:after)^1.0 (contents:turn)^1.0 (contents:miss)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-6216",
+              "title": "Community Center",
+              "source_url": "https://stardewvalleywiki.com/Community_Center"
+            },
+            {
+              "id": "wiki-5803",
+              "title": "Witch's Hut",
+              "source_url": "https://stardewvalleywiki.com/Witch's_Hut"
+            },
+            {
+              "id": "wiki-5595",
+              "title": "JojaMart",
+              "source_url": "https://stardewvalleywiki.com/JojaMart"
+            },
+            {
+              "id": "wiki-2207",
+              "title": "Joja Community Development Form",
+              "source_url": "https://stardewvalleywiki.com/Joja_Community_Development_Form"
+            },
+            {
+              "id": "wiki-1574",
+              "title": "Junimos",
+              "source_url": "https://stardewvalleywiki.com/Junimos"
+            },
+            {
+              "id": "wiki-3980",
+              "title": "Random Events",
+              "source_url": "https://stardewvalleywiki.com/Random_Events"
+            },
+            {
+              "id": "wiki-1742",
+              "title": "Version History",
+              "source_url": "https://stardewvalleywiki.com/Version_History"
+            },
+            {
+              "id": "wiki-289",
+              "title": "Robin",
+              "source_url": "https://stardewvalleywiki.com/Robin"
+            },
+            {
+              "id": "wiki-280",
+              "title": "Jodi",
+              "source_url": "https://stardewvalleywiki.com/Jodi"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-527",
+            "wiki-6216",
+            "wiki-5803",
+            "wiki-5595",
+            "wiki-2207",
+            "wiki-1574",
+            "wiki-3980",
+            "wiki-1742",
+            "wiki-289",
+            "wiki-280"
+          ],
+          "query_details": {
+            "original": "What can I turn in for the Missing Bundle after I finish the Community Center?",
+            "normalized": "What can I turn in for the Missing Bundle after I finish the Community Center?",
+            "retrieval_text": "turn in for the Missing Bundle after finish the Community Center",
+            "removed_question_terms": [
+              "can",
+              "i",
+              "what"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "after",
+              "bundl",
+              "center",
+              "commun",
+              "finish",
+              "miss",
+              "turn"
+            ],
+            "executed": "(contents:center)^1.0 (contents:bundl)^1.0 (contents:commun)^1.0 (contents:finish)^1.0 (contents:after)^1.0 (contents:turn)^1.0 (contents:miss)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-6216",
+              "title": "Community Center",
+              "source_url": "https://stardewvalleywiki.com/Community_Center"
+            },
+            {
+              "id": "wiki-5803",
+              "title": "Witch's Hut",
+              "source_url": "https://stardewvalleywiki.com/Witch's_Hut"
+            },
+            {
+              "id": "wiki-5595",
+              "title": "JojaMart",
+              "source_url": "https://stardewvalleywiki.com/JojaMart"
+            },
+            {
+              "id": "wiki-2207",
+              "title": "Joja Community Development Form",
+              "source_url": "https://stardewvalleywiki.com/Joja_Community_Development_Form"
+            },
+            {
+              "id": "wiki-1574",
+              "title": "Junimos",
+              "source_url": "https://stardewvalleywiki.com/Junimos"
+            },
+            {
+              "id": "wiki-3980",
+              "title": "Random Events",
+              "source_url": "https://stardewvalleywiki.com/Random_Events"
+            },
+            {
+              "id": "wiki-1742",
+              "title": "Version History",
+              "source_url": "https://stardewvalleywiki.com/Version_History"
+            },
+            {
+              "id": "wiki-289",
+              "title": "Robin",
+              "source_url": "https://stardewvalleywiki.com/Robin"
+            },
+            {
+              "id": "wiki-280",
+              "title": "Jodi",
+              "source_url": "https://stardewvalleywiki.com/Jodi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bundles-06",
+      "query": "How many gold-star crops do I need for the Quality Crops Bundle to unlock the greenhouse?",
+      "topic": "bundles",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.9828920819566879,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-1368",
+            "wiki-12349",
+            "wiki-527",
+            "wiki-1707",
+            "wiki-345",
+            "wiki-1516",
+            "wiki-1742",
+            "wiki-16953",
+            "wiki-11532",
+            "wiki-1475"
+          ],
+          "query_details": {
+            "original": "How many gold-star crops do I need for the Quality Crops Bundle to unlock the greenhouse?",
+            "normalized": "How many gold-star crops do I need for the Quality Crops Bundle to unlock the greenhouse?",
+            "retrieval_text": "many gold star crops for the Quality Crops Bundle to unlock the greenhouse",
+            "removed_question_terms": [
+              "do",
+              "how",
+              "i",
+              "need"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "bundl",
+              "crop",
+              "gold",
+              "greenhous",
+              "mani",
+              "qualiti",
+              "star",
+              "unlock"
+            ],
+            "executed": "(contents:gold)^1.0 (contents:unlock)^1.0 (contents:greenhous)^1.0 (contents:star)^1.0 (contents:bundl)^1.0 (contents:mani)^1.0 (contents:crop)^1.0 (contents:qualiti)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-1368",
+              "title": "Greenhouse",
+              "source_url": "https://stardewvalleywiki.com/Greenhouse"
+            },
+            {
+              "id": "wiki-12349",
+              "title": "Remixed Bundles",
+              "source_url": "https://stardewvalleywiki.com/Remixed_Bundles"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-1707",
+              "title": "Stone",
+              "source_url": "https://stardewvalleywiki.com/Stone"
+            },
+            {
+              "id": "wiki-345",
+              "title": "Crops",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Crops&oldid=193979"
+            },
+            {
+              "id": "wiki-1516",
+              "title": "Winter",
+              "source_url": "https://stardewvalleywiki.com/Winter"
+            },
+            {
+              "id": "wiki-1742",
+              "title": "Version History",
+              "source_url": "https://stardewvalleywiki.com/Version_History"
+            },
+            {
+              "id": "wiki-16953",
+              "title": "Fruit Trees",
+              "source_url": "https://stardewvalleywiki.com/Fruit_Trees"
+            },
+            {
+              "id": "wiki-11532",
+              "title": "Ginger Island",
+              "source_url": "https://stardewvalleywiki.com/Ginger_Island"
+            },
+            {
+              "id": "wiki-1475",
+              "title": "Skills",
+              "source_url": "https://stardewvalleywiki.com/Skills"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.9828920819566879,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-1368",
+            "wiki-12349",
+            "wiki-527",
+            "wiki-1707",
+            "wiki-345",
+            "wiki-1516",
+            "wiki-1742",
+            "wiki-16953",
+            "wiki-11532",
+            "wiki-1475"
+          ],
+          "query_details": {
+            "original": "How many gold-star crops do I need for the Quality Crops Bundle to unlock the greenhouse?",
+            "normalized": "How many gold-star crops do I need for the Quality Crops Bundle to unlock the greenhouse?",
+            "retrieval_text": "many gold star crops for the Quality Crops Bundle to unlock the greenhouse",
+            "removed_question_terms": [
+              "do",
+              "how",
+              "i",
+              "need"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [
+              {
+                "term": "pantry",
+                "rule": "greenhouse-unlock",
+                "source": "Domain terminology: Stardew Valley Wiki / Pantry"
+              }
+            ],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "bundl",
+              "crop",
+              "gold",
+              "greenhous",
+              "mani",
+              "qualiti",
+              "star",
+              "unlock"
+            ],
+            "executed": "(contents:gold)^1.0 (contents:unlock)^1.0 (contents:greenhous)^1.0 (contents:star)^1.0 (contents:pantri)^0.35 (contents:bundl)^1.0 (contents:mani)^1.0 (contents:crop)^1.0 (contents:qualiti)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-1368",
+              "title": "Greenhouse",
+              "source_url": "https://stardewvalleywiki.com/Greenhouse"
+            },
+            {
+              "id": "wiki-12349",
+              "title": "Remixed Bundles",
+              "source_url": "https://stardewvalleywiki.com/Remixed_Bundles"
+            },
+            {
+              "id": "wiki-527",
+              "title": "Bundles",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Bundles&oldid=195448"
+            },
+            {
+              "id": "wiki-1707",
+              "title": "Stone",
+              "source_url": "https://stardewvalleywiki.com/Stone"
+            },
+            {
+              "id": "wiki-345",
+              "title": "Crops",
+              "source_url": "https://stardewvalleywiki.com/mediawiki/index.php?title=Crops&oldid=193979"
+            },
+            {
+              "id": "wiki-1516",
+              "title": "Winter",
+              "source_url": "https://stardewvalleywiki.com/Winter"
+            },
+            {
+              "id": "wiki-1742",
+              "title": "Version History",
+              "source_url": "https://stardewvalleywiki.com/Version_History"
+            },
+            {
+              "id": "wiki-16953",
+              "title": "Fruit Trees",
+              "source_url": "https://stardewvalleywiki.com/Fruit_Trees"
+            },
+            {
+              "id": "wiki-11532",
+              "title": "Ginger Island",
+              "source_url": "https://stardewvalleywiki.com/Ginger_Island"
+            },
+            {
+              "id": "wiki-1475",
+              "title": "Skills",
+              "source_url": "https://stardewvalleywiki.com/Skills"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gifts-03",
+      "query": "Do gifts work differently after marriage? My friendship with Leah seems stuck at ten hearts.",
+      "topic": "gifts",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.631251450669265,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-264",
+            "wiki-265",
+            "wiki-291",
+            "wiki-1541",
+            "wiki-273",
+            "wiki-261",
+            "wiki-255",
+            "wiki-259",
+            "wiki-258",
+            "wiki-266"
+          ],
+          "query_details": {
+            "original": "Do gifts work differently after marriage? My friendship with Leah seems stuck at ten hearts.",
+            "normalized": "Do gifts work differently after marriage? My friendship with Leah seems stuck at ten hearts.",
+            "retrieval_text": "gifts work differently after marriage friendship with Leah seems stuck at ten hearts",
+            "removed_question_terms": [
+              "do",
+              "my"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "after",
+              "differ",
+              "friendship",
+              "gift",
+              "heart",
+              "leah",
+              "marriag",
+              "seem",
+              "stuck",
+              "ten",
+              "work"
+            ],
+            "executed": "(contents:gift)^1.0 (contents:leah)^1.0 (contents:marriag)^1.0 (contents:friendship)^1.0 (contents:work)^1.0 (contents:stuck)^1.0 (contents:after)^1.0 (contents:ten)^1.0 (contents:differ)^1.0 (contents:heart)^1.0 (contents:seem)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-264",
+              "title": "Leah",
+              "source_url": "https://stardewvalleywiki.com/Leah"
+            },
+            {
+              "id": "wiki-265",
+              "title": "Maru",
+              "source_url": "https://stardewvalleywiki.com/Maru"
+            },
+            {
+              "id": "wiki-291",
+              "title": "Shane",
+              "source_url": "https://stardewvalleywiki.com/Shane"
+            },
+            {
+              "id": "wiki-1541",
+              "title": "Marriage",
+              "source_url": "https://stardewvalleywiki.com/Marriage"
+            },
+            {
+              "id": "wiki-273",
+              "title": "Emily",
+              "source_url": "https://stardewvalleywiki.com/Emily"
+            },
+            {
+              "id": "wiki-261",
+              "title": "Sebastian",
+              "source_url": "https://stardewvalleywiki.com/Sebastian"
+            },
+            {
+              "id": "wiki-255",
+              "title": "Alex",
+              "source_url": "https://stardewvalleywiki.com/Alex"
+            },
+            {
+              "id": "wiki-259",
+              "title": "Harvey",
+              "source_url": "https://stardewvalleywiki.com/Harvey"
+            },
+            {
+              "id": "wiki-258",
+              "title": "Elliott",
+              "source_url": "https://stardewvalleywiki.com/Elliott"
+            },
+            {
+              "id": "wiki-266",
+              "title": "Penny",
+              "source_url": "https://stardewvalleywiki.com/Penny"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.631251450669265,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-264",
+            "wiki-265",
+            "wiki-291",
+            "wiki-1541",
+            "wiki-273",
+            "wiki-261",
+            "wiki-255",
+            "wiki-259",
+            "wiki-258",
+            "wiki-266"
+          ],
+          "query_details": {
+            "original": "Do gifts work differently after marriage? My friendship with Leah seems stuck at ten hearts.",
+            "normalized": "Do gifts work differently after marriage? My friendship with Leah seems stuck at ten hearts.",
+            "retrieval_text": "gifts work differently after marriage friendship with Leah seems stuck at ten hearts",
+            "removed_question_terms": [
+              "do",
+              "my"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "after",
+              "differ",
+              "friendship",
+              "gift",
+              "heart",
+              "leah",
+              "marriag",
+              "seem",
+              "stuck",
+              "ten",
+              "work"
+            ],
+            "executed": "(contents:gift)^1.0 (contents:leah)^1.0 (contents:marriag)^1.0 (contents:friendship)^1.0 (contents:work)^1.0 (contents:stuck)^1.0 (contents:after)^1.0 (contents:ten)^1.0 (contents:differ)^1.0 (contents:heart)^1.0 (contents:seem)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-264",
+              "title": "Leah",
+              "source_url": "https://stardewvalleywiki.com/Leah"
+            },
+            {
+              "id": "wiki-265",
+              "title": "Maru",
+              "source_url": "https://stardewvalleywiki.com/Maru"
+            },
+            {
+              "id": "wiki-291",
+              "title": "Shane",
+              "source_url": "https://stardewvalleywiki.com/Shane"
+            },
+            {
+              "id": "wiki-1541",
+              "title": "Marriage",
+              "source_url": "https://stardewvalleywiki.com/Marriage"
+            },
+            {
+              "id": "wiki-273",
+              "title": "Emily",
+              "source_url": "https://stardewvalleywiki.com/Emily"
+            },
+            {
+              "id": "wiki-261",
+              "title": "Sebastian",
+              "source_url": "https://stardewvalleywiki.com/Sebastian"
+            },
+            {
+              "id": "wiki-255",
+              "title": "Alex",
+              "source_url": "https://stardewvalleywiki.com/Alex"
+            },
+            {
+              "id": "wiki-259",
+              "title": "Harvey",
+              "source_url": "https://stardewvalleywiki.com/Harvey"
+            },
+            {
+              "id": "wiki-258",
+              "title": "Elliott",
+              "source_url": "https://stardewvalleywiki.com/Elliott"
+            },
+            {
+              "id": "wiki-266",
+              "title": "Penny",
+              "source_url": "https://stardewvalleywiki.com/Penny"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gifts-04",
+      "query": "Can I give Leo a Stardrop Tea and a loved gift on his birthday, and how much friendship is that worth?",
+      "topic": "gifts",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.631251450669265,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-15029",
+            "wiki-288",
+            "wiki-278",
+            "wiki-548",
+            "wiki-293",
+            "wiki-283",
+            "wiki-290",
+            "wiki-275",
+            "wiki-269",
+            "wiki-281"
+          ],
+          "query_details": {
+            "original": "Can I give Leo a Stardrop Tea and a loved gift on his birthday, and how much friendship is that worth?",
+            "normalized": "Can I give Leo a Stardrop Tea and a loved gift on his birthday, and how much friendship is that worth?",
+            "retrieval_text": "give Leo a Stardrop Tea and a loved gift on his birthday and much friendship is that worth",
+            "removed_question_terms": [
+              "can",
+              "how",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "birthdai",
+              "friendship",
+              "gift",
+              "give",
+              "hi",
+              "leo",
+              "love",
+              "much",
+              "stardrop",
+              "tea",
+              "worth"
+            ],
+            "executed": "(contents:birthdai)^1.0 (contents:gift)^1.0 (contents:love)^1.0 (contents:give)^1.0 (contents:hi)^1.0 (contents:tea)^1.0 (contents:friendship)^1.0 (contents:stardrop)^1.0 (contents:leo)^1.0 (contents:much)^1.0 (contents:worth)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-15029",
+              "title": "Stardrop Tea",
+              "source_url": "https://stardewvalleywiki.com/Stardrop_Tea"
+            },
+            {
+              "id": "wiki-288",
+              "title": "Pierre",
+              "source_url": "https://stardewvalleywiki.com/Pierre"
+            },
+            {
+              "id": "wiki-278",
+              "title": "Gus",
+              "source_url": "https://stardewvalleywiki.com/Gus"
+            },
+            {
+              "id": "wiki-548",
+              "title": "Friendship",
+              "source_url": "https://stardewvalleywiki.com/Friendship"
+            },
+            {
+              "id": "wiki-293",
+              "title": "Willy",
+              "source_url": "https://stardewvalleywiki.com/Willy"
+            },
+            {
+              "id": "wiki-283",
+              "title": "Linus",
+              "source_url": "https://stardewvalleywiki.com/Linus"
+            },
+            {
+              "id": "wiki-290",
+              "title": "Sandy",
+              "source_url": "https://stardewvalleywiki.com/Sandy"
+            },
+            {
+              "id": "wiki-275",
+              "title": "George",
+              "source_url": "https://stardewvalleywiki.com/George"
+            },
+            {
+              "id": "wiki-269",
+              "title": "Wizard",
+              "source_url": "https://stardewvalleywiki.com/Wizard"
+            },
+            {
+              "id": "wiki-281",
+              "title": "Kent",
+              "source_url": "https://stardewvalleywiki.com/Kent"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.6885288809404666,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-15029",
+            "wiki-288",
+            "wiki-548",
+            "wiki-278",
+            "wiki-293",
+            "wiki-269",
+            "wiki-283",
+            "wiki-290",
+            "wiki-282",
+            "wiki-275"
+          ],
+          "query_details": {
+            "original": "Can I give Leo a Stardrop Tea and a loved gift on his birthday, and how much friendship is that worth?",
+            "normalized": "Can I give Leo a Stardrop Tea and a loved gift on his birthday, and how much friendship is that worth?",
+            "retrieval_text": "give Leo a Stardrop Tea and a loved gift on his birthday and much friendship is that worth",
+            "removed_question_terms": [
+              "can",
+              "how",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [
+              {
+                "term": "price",
+                "rule": "money-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Crops"
+              },
+              {
+                "term": "gold",
+                "rule": "money-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Crops"
+              }
+            ],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "birthdai",
+              "friendship",
+              "gift",
+              "give",
+              "hi",
+              "leo",
+              "love",
+              "much",
+              "stardrop",
+              "tea",
+              "worth"
+            ],
+            "executed": "(contents:gift)^1.0 (contents:love)^1.0 (contents:give)^1.0 (contents:hi)^1.0 (contents:friendship)^1.0 (contents:worth)^1.0 (contents:birthdai)^1.0 (contents:gold)^0.35 (contents:tea)^1.0 (contents:stardrop)^1.0 (contents:price)^0.35 (contents:leo)^1.0 (contents:much)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-15029",
+              "title": "Stardrop Tea",
+              "source_url": "https://stardewvalleywiki.com/Stardrop_Tea"
+            },
+            {
+              "id": "wiki-288",
+              "title": "Pierre",
+              "source_url": "https://stardewvalleywiki.com/Pierre"
+            },
+            {
+              "id": "wiki-548",
+              "title": "Friendship",
+              "source_url": "https://stardewvalleywiki.com/Friendship"
+            },
+            {
+              "id": "wiki-278",
+              "title": "Gus",
+              "source_url": "https://stardewvalleywiki.com/Gus"
+            },
+            {
+              "id": "wiki-293",
+              "title": "Willy",
+              "source_url": "https://stardewvalleywiki.com/Willy"
+            },
+            {
+              "id": "wiki-269",
+              "title": "Wizard",
+              "source_url": "https://stardewvalleywiki.com/Wizard"
+            },
+            {
+              "id": "wiki-283",
+              "title": "Linus",
+              "source_url": "https://stardewvalleywiki.com/Linus"
+            },
+            {
+              "id": "wiki-290",
+              "title": "Sandy",
+              "source_url": "https://stardewvalleywiki.com/Sandy"
+            },
+            {
+              "id": "wiki-282",
+              "title": "Lewis",
+              "source_url": "https://stardewvalleywiki.com/Lewis"
+            },
+            {
+              "id": "wiki-275",
+              "title": "George",
+              "source_url": "https://stardewvalleywiki.com/George"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gifts-05",
+      "query": "Why aren't my gifts to the Dwarf raising his friendship?",
+      "topic": "gifts",
+      "methods": {
+        "bm25": {
+          "mrr": 0.0,
+          "ndcg": 0.0,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": false,
+          "ranking": [
+            "wiki-255",
+            "wiki-285",
+            "wiki-275",
+            "wiki-265",
+            "wiki-289",
+            "wiki-261",
+            "wiki-278",
+            "wiki-274",
+            "wiki-273",
+            "wiki-272"
+          ],
+          "query_details": {
+            "original": "Why aren't my gifts to the Dwarf raising his friendship?",
+            "normalized": "Why aren't my gifts to the Dwarf raising his friendship?",
+            "retrieval_text": "aren't gifts to the Dwarf raising his friendship",
+            "removed_question_terms": [
+              "my",
+              "why"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "aren't",
+              "dwarf",
+              "friendship",
+              "gift",
+              "hi",
+              "rais"
+            ],
+            "executed": "(contents:gift)^1.0 (contents:hi)^1.0 (contents:friendship)^1.0 (contents:dwarf)^1.0 (contents:aren't)^1.0 (contents:rais)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-255",
+              "title": "Alex",
+              "source_url": "https://stardewvalleywiki.com/Alex"
+            },
+            {
+              "id": "wiki-285",
+              "title": "Marnie",
+              "source_url": "https://stardewvalleywiki.com/Marnie"
+            },
+            {
+              "id": "wiki-275",
+              "title": "George",
+              "source_url": "https://stardewvalleywiki.com/George"
+            },
+            {
+              "id": "wiki-265",
+              "title": "Maru",
+              "source_url": "https://stardewvalleywiki.com/Maru"
+            },
+            {
+              "id": "wiki-289",
+              "title": "Robin",
+              "source_url": "https://stardewvalleywiki.com/Robin"
+            },
+            {
+              "id": "wiki-261",
+              "title": "Sebastian",
+              "source_url": "https://stardewvalleywiki.com/Sebastian"
+            },
+            {
+              "id": "wiki-278",
+              "title": "Gus",
+              "source_url": "https://stardewvalleywiki.com/Gus"
+            },
+            {
+              "id": "wiki-274",
+              "title": "Evelyn",
+              "source_url": "https://stardewvalleywiki.com/Evelyn"
+            },
+            {
+              "id": "wiki-273",
+              "title": "Emily",
+              "source_url": "https://stardewvalleywiki.com/Emily"
+            },
+            {
+              "id": "wiki-272",
+              "title": "Demetrius",
+              "source_url": "https://stardewvalleywiki.com/Demetrius"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 0.0,
+          "ndcg": 0.0,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": false,
+          "ranking": [
+            "wiki-255",
+            "wiki-285",
+            "wiki-275",
+            "wiki-265",
+            "wiki-289",
+            "wiki-261",
+            "wiki-278",
+            "wiki-274",
+            "wiki-273",
+            "wiki-272"
+          ],
+          "query_details": {
+            "original": "Why aren't my gifts to the Dwarf raising his friendship?",
+            "normalized": "Why aren't my gifts to the Dwarf raising his friendship?",
+            "retrieval_text": "aren't gifts to the Dwarf raising his friendship",
+            "removed_question_terms": [
+              "my",
+              "why"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "aren't",
+              "dwarf",
+              "friendship",
+              "gift",
+              "hi",
+              "rais"
+            ],
+            "executed": "(contents:gift)^1.0 (contents:hi)^1.0 (contents:friendship)^1.0 (contents:dwarf)^1.0 (contents:aren't)^1.0 (contents:rais)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-255",
+              "title": "Alex",
+              "source_url": "https://stardewvalleywiki.com/Alex"
+            },
+            {
+              "id": "wiki-285",
+              "title": "Marnie",
+              "source_url": "https://stardewvalleywiki.com/Marnie"
+            },
+            {
+              "id": "wiki-275",
+              "title": "George",
+              "source_url": "https://stardewvalleywiki.com/George"
+            },
+            {
+              "id": "wiki-265",
+              "title": "Maru",
+              "source_url": "https://stardewvalleywiki.com/Maru"
+            },
+            {
+              "id": "wiki-289",
+              "title": "Robin",
+              "source_url": "https://stardewvalleywiki.com/Robin"
+            },
+            {
+              "id": "wiki-261",
+              "title": "Sebastian",
+              "source_url": "https://stardewvalleywiki.com/Sebastian"
+            },
+            {
+              "id": "wiki-278",
+              "title": "Gus",
+              "source_url": "https://stardewvalleywiki.com/Gus"
+            },
+            {
+              "id": "wiki-274",
+              "title": "Evelyn",
+              "source_url": "https://stardewvalleywiki.com/Evelyn"
+            },
+            {
+              "id": "wiki-273",
+              "title": "Emily",
+              "source_url": "https://stardewvalleywiki.com/Emily"
+            },
+            {
+              "id": "wiki-272",
+              "title": "Demetrius",
+              "source_url": "https://stardewvalleywiki.com/Demetrius"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gifts-06",
+      "query": "I've already given a villager two gifts this week. Can I still give them something on their birthday?",
+      "topic": "gifts",
+      "methods": {
+        "bm25": {
+          "mrr": 1.0,
+          "ndcg": 0.6352363165194673,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-273",
+            "wiki-265",
+            "wiki-263",
+            "wiki-275",
+            "wiki-1541",
+            "wiki-291",
+            "wiki-267",
+            "wiki-255",
+            "wiki-258",
+            "wiki-259"
+          ],
+          "query_details": {
+            "original": "I've already given a villager two gifts this week. Can I still give them something on their birthday?",
+            "normalized": "I've already given a villager two gifts this week. Can I still give them something on their birthday?",
+            "retrieval_text": "I've already given a villager two gifts this week still give them something on their birthday",
+            "removed_question_terms": [
+              "can",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "alreadi",
+              "birthdai",
+              "gift",
+              "give",
+              "given",
+              "i'v",
+              "someth",
+              "still",
+              "them",
+              "two",
+              "villag",
+              "week"
+            ],
+            "executed": "(contents:birthdai)^1.0 (contents:gift)^1.0 (contents:give)^1.0 (contents:given)^1.0 (contents:still)^1.0 (contents:week)^1.0 (contents:someth)^1.0 (contents:alreadi)^1.0 (contents:i'v)^1.0 (contents:them)^1.0 (contents:two)^1.0 (contents:villag)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-273",
+              "title": "Emily",
+              "source_url": "https://stardewvalleywiki.com/Emily"
+            },
+            {
+              "id": "wiki-265",
+              "title": "Maru",
+              "source_url": "https://stardewvalleywiki.com/Maru"
+            },
+            {
+              "id": "wiki-263",
+              "title": "Haley",
+              "source_url": "https://stardewvalleywiki.com/Haley"
+            },
+            {
+              "id": "wiki-275",
+              "title": "George",
+              "source_url": "https://stardewvalleywiki.com/George"
+            },
+            {
+              "id": "wiki-1541",
+              "title": "Marriage",
+              "source_url": "https://stardewvalleywiki.com/Marriage"
+            },
+            {
+              "id": "wiki-291",
+              "title": "Shane",
+              "source_url": "https://stardewvalleywiki.com/Shane"
+            },
+            {
+              "id": "wiki-267",
+              "title": "Krobus",
+              "source_url": "https://stardewvalleywiki.com/Krobus"
+            },
+            {
+              "id": "wiki-255",
+              "title": "Alex",
+              "source_url": "https://stardewvalleywiki.com/Alex"
+            },
+            {
+              "id": "wiki-258",
+              "title": "Elliott",
+              "source_url": "https://stardewvalleywiki.com/Elliott"
+            },
+            {
+              "id": "wiki-259",
+              "title": "Harvey",
+              "source_url": "https://stardewvalleywiki.com/Harvey"
+            }
+          ]
+        },
+        "expanded": {
+          "mrr": 1.0,
+          "ndcg": 0.7304204332435885,
+          "judged_at_k": 10,
+          "retrieved_at_k": 10,
+          "has_relevant": true,
+          "ranking": [
+            "wiki-273",
+            "wiki-265",
+            "wiki-263",
+            "wiki-1541",
+            "wiki-275",
+            "wiki-291",
+            "wiki-548",
+            "wiki-255",
+            "wiki-258",
+            "wiki-267"
+          ],
+          "query_details": {
+            "original": "I've already given a villager two gifts this week. Can I still give them something on their birthday?",
+            "normalized": "I've already given a villager two gifts this week. Can I still give them something on their birthday?",
+            "retrieval_text": "I've already given a villager two gifts this week still give them something on their birthday",
+            "removed_question_terms": [
+              "can",
+              "i"
+            ],
+            "preprocessing": "shared-question-stopwords-v1",
+            "expanded_terms": [
+              {
+                "term": "friendship",
+                "rule": "gift-vocabulary",
+                "source": "Domain terminology: Stardew Valley Wiki / Friendship"
+              }
+            ],
+            "lexicon_version": "1.0.0",
+            "lexicon_sha256": "47ddbcdbf202a3fd4a532f6c91f13f45881e0de81d81f7ec9ac0f1648dfd303a",
+            "original_weight": 1.0,
+            "expansion_weight": 0.35,
+            "analyzed_original_terms": [
+              "alreadi",
+              "birthdai",
+              "gift",
+              "give",
+              "given",
+              "i'v",
+              "someth",
+              "still",
+              "them",
+              "two",
+              "villag",
+              "week"
+            ],
+            "executed": "(contents:gift)^1.0 (contents:give)^1.0 (contents:given)^1.0 (contents:still)^1.0 (contents:friendship)^0.35 (contents:week)^1.0 (contents:someth)^1.0 (contents:them)^1.0 (contents:two)^1.0 (contents:villag)^1.0 (contents:birthdai)^1.0 (contents:alreadi)^1.0 (contents:i'v)^1.0"
+          },
+          "hits": [
+            {
+              "id": "wiki-273",
+              "title": "Emily",
+              "source_url": "https://stardewvalleywiki.com/Emily"
+            },
+            {
+              "id": "wiki-265",
+              "title": "Maru",
+              "source_url": "https://stardewvalleywiki.com/Maru"
+            },
+            {
+              "id": "wiki-263",
+              "title": "Haley",
+              "source_url": "https://stardewvalleywiki.com/Haley"
+            },
+            {
+              "id": "wiki-1541",
+              "title": "Marriage",
+              "source_url": "https://stardewvalleywiki.com/Marriage"
+            },
+            {
+              "id": "wiki-275",
+              "title": "George",
+              "source_url": "https://stardewvalleywiki.com/George"
+            },
+            {
+              "id": "wiki-291",
+              "title": "Shane",
+              "source_url": "https://stardewvalleywiki.com/Shane"
+            },
+            {
+              "id": "wiki-548",
+              "title": "Friendship",
+              "source_url": "https://stardewvalleywiki.com/Friendship"
+            },
+            {
+              "id": "wiki-255",
+              "title": "Alex",
+              "source_url": "https://stardewvalleywiki.com/Alex"
+            },
+            {
+              "id": "wiki-258",
+              "title": "Elliott",
+              "source_url": "https://stardewvalleywiki.com/Elliott"
+            },
+            {
+              "id": "wiki-267",
+              "title": "Krobus",
+              "source_url": "https://stardewvalleywiki.com/Krobus"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "finished_at": "2026-11-18T15:50:53.441109+00:00"
+}

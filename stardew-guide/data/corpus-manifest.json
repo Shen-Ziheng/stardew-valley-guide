@@ -1,0 +1,4085 @@
+{
+  "schema": 1,
+  "created_at": "2026-11-18T11:58:28.472590+00:00",
+  "corpus_sha256": "ac8a164e647978c88c6d2f5b7f548304dd78a0b9dfb70a60cfea1537dc23a228",
+  "document_count": 2235,
+  "language": "en",
+  "preprocessing_version": "mediawiki-browser-refresh-1.0.0",
+  "deduplication": "Wiki redirects consolidated by canonical article heading, aliases retained; separate Wiki and GitHub provenance retained",
+  "skipped": [
+    {
+      "title": "2,500 Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "25,000 Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "5,000 Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "A Night on Eco Hill",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'A Night On Eco-Hill'"
+    },
+    {
+      "title": "Abigail",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Abigail"
+    },
+    {
+      "title": "Achievements",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Achievements"
+    },
+    {
+      "title": "Adventurer's Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Adventurer's guild",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Adventurer's Guild"
+    },
+    {
+      "title": "Amaranth seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Amaranth Seeds"
+    },
+    {
+      "title": "Anchor (furniture)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Anchor (furniture)"
+    },
+    {
+      "title": "Ancient Fruit seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Ancient Seeds"
+    },
+    {
+      "title": "Ancient Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Ancient Seeds"
+    },
+    {
+      "title": "Animal Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Aquamarine Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Aquatic Overpopulation",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Arctic Shard",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Arctic shard",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Artful",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Artichoke seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artichoke Seeds"
+    },
+    {
+      "title": "Artifacts",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artifacts"
+    },
+    {
+      "title": "Artisan",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farming"
+    },
+    {
+      "title": "Artisan Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Artisan Goods",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artisan Goods"
+    },
+    {
+      "title": "Artisan goods",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artisan Goods"
+    },
+    {
+      "title": "Auto Grabber",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Auto-Grabber"
+    },
+    {
+      "title": "Auto Hook",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Auto Petter",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Auto-Petter"
+    },
+    {
+      "title": "Autograbber",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Auto-Grabber"
+    },
+    {
+      "title": "Axes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Axes"
+    },
+    {
+      "title": "Bait item",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bait (item)"
+    },
+    {
+      "title": "Bands",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rings"
+    },
+    {
+      "title": "Bathhouse",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spa"
+    },
+    {
+      "title": "Battery Pack",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Battery Pack"
+    },
+    {
+      "title": "Beach farm",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farm Maps"
+    },
+    {
+      "title": "Bear's knowledge",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bear's Knowledge"
+    },
+    {
+      "title": "Bee House",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bee House"
+    },
+    {
+      "title": "Bee house",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bee House"
+    },
+    {
+      "title": "Beehive",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bee House"
+    },
+    {
+      "title": "Beet seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Beet Seeds"
+    },
+    {
+      "title": "Berry basket",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Big Barn",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Barn"
+    },
+    {
+      "title": "Blackberry Basket",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Blacksmith's Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Blacksmith (profession)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Blue City",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Blue City'"
+    },
+    {
+      "title": "Blue Jazz seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Jazz Seeds"
+    },
+    {
+      "title": "Blueberries",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Blueberries'"
+    },
+    {
+      "title": "Blueberry seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Blueberry Seeds"
+    },
+    {
+      "title": "Blueprint",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Boiler Room",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Bok Choy seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bok Choy Seeds"
+    },
+    {
+      "title": "Bombs",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Bone Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Boots",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Footwear"
+    },
+    {
+      "title": "Bottomless",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Breakup event",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bouquet"
+    },
+    {
+      "title": "Brute",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Combat"
+    },
+    {
+      "title": "Bubbles",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Buff",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Buffs",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Bug Killer",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Buildings",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Carpenter's Shop"
+    },
+    {
+      "title": "Bundles",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Burgler's Ring",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Burglar's Ring"
+    },
+    {
+      "title": "Burnt Offering",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Burnt Offering'"
+    },
+    {
+      "title": "Bus Stop",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bus Stop"
+    },
+    {
+      "title": "Bus stop",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bus Stop"
+    },
+    {
+      "title": "Calendar",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Calendar"
+    },
+    {
+      "title": "Calender",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Calendar"
+    },
+    {
+      "title": "Calico Egg Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Carpenter",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Carpenter's Shop"
+    },
+    {
+      "title": "Carpenter's Shop",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Carpenter's Shop"
+    },
+    {
+      "title": "Cat",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Animals"
+    },
+    {
+      "title": "Catalogue",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Catalogue"
+    },
+    {
+      "title": "Cauliflower seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cauliflower Seeds"
+    },
+    {
+      "title": "Cave Insects",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Adventurer's Guild"
+    },
+    {
+      "title": "Chair",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Furniture"
+    },
+    {
+      "title": "Chairs",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Furniture"
+    },
+    {
+      "title": "Chef's Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Chicken",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Chicken"
+    },
+    {
+      "title": "Chicken Statue (artifact)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Chicken Statue"
+    },
+    {
+      "title": "Chicken statue",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Chicken Statue"
+    },
+    {
+      "title": "Chickens",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Chicken"
+    },
+    {
+      "title": "Children",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Children"
+    },
+    {
+      "title": "Cinder Shard Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Clay Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Clothing",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Clothing"
+    },
+    {
+      "title": "Clubs",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weapons"
+    },
+    {
+      "title": "Coal Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Combat",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Combat"
+    },
+    {
+      "title": "Community Centre",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Community Center"
+    },
+    {
+      "title": "Community Upgrade",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Carpenter's Shop"
+    },
+    {
+      "title": "Community center",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Community Center"
+    },
+    {
+      "title": "ConcernedApe Hat",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "??? (hat)"
+    },
+    {
+      "title": "Construction Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Cookies",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cookie"
+    },
+    {
+      "title": "Coop",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Coop"
+    },
+    {
+      "title": "Coopmaster",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farming"
+    },
+    {
+      "title": "Copper Axe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Axes"
+    },
+    {
+      "title": "Copper Ore",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Copper Ore"
+    },
+    {
+      "title": "Copper bar",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Copper Bar"
+    },
+    {
+      "title": "Copper ingot",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Copper Bar"
+    },
+    {
+      "title": "Copper ore",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Copper Ore"
+    },
+    {
+      "title": "Copper pickaxe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pickaxes"
+    },
+    {
+      "title": "Corn seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Corn Seeds"
+    },
+    {
+      "title": "Cottage",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farmhouse"
+    },
+    {
+      "title": "Crab Pot Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Crab pot",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crab Pot"
+    },
+    {
+      "title": "Crafting",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Crafts Room",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Cranberry",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cranberries"
+    },
+    {
+      "title": "Cranberry seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cranberry Seeds"
+    },
+    {
+      "title": "Crane Game",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Movie Theater"
+    },
+    {
+      "title": "Crayfish",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crayfish"
+    },
+    {
+      "title": "Critical Strike",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crit. Power"
+    },
+    {
+      "title": "Crow",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Animals"
+    },
+    {
+      "title": "Crusader",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Crystal fruit",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crystal Fruit"
+    },
+    {
+      "title": "Crystal path",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crystal Path"
+    },
+    {
+      "title": "Dagger",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weapons"
+    },
+    {
+      "title": "Daggers",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weapons"
+    },
+    {
+      "title": "Dancing Grass",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Dancing Grass'"
+    },
+    {
+      "title": "Day Cycle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Day Cycle"
+    },
+    {
+      "title": "Defender",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Combat"
+    },
+    {
+      "title": "Deluxe Barn",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Barn"
+    },
+    {
+      "title": "Deluxe Coop",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Coop"
+    },
+    {
+      "title": "Deluxe Speed Gro",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Deluxe Speed-Gro"
+    },
+    {
+      "title": "Desert",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Desert"
+    },
+    {
+      "title": "Desert Mines",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skull Cavern"
+    },
+    {
+      "title": "Desperado",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Combat"
+    },
+    {
+      "title": "Developer Blog",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Developer Blog"
+    },
+    {
+      "title": "Diamond Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Dining Chair (red)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Dining Chair (red)"
+    },
+    {
+      "title": "Dining Chair (yellow)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Dining Chair (yellow)"
+    },
+    {
+      "title": "Dish O The Sea",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Dish O' The Sea"
+    },
+    {
+      "title": "Dish o' The Sea",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Dish O' The Sea"
+    },
+    {
+      "title": "Divorce",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Marriage"
+    },
+    {
+      "title": "Dog",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Animals"
+    },
+    {
+      "title": "Duck Mayonnaise",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Duck Mayonnaise"
+    },
+    {
+      "title": "Duggy",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Duggy"
+    },
+    {
+      "title": "Dust Sprite",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Dust Sprite"
+    },
+    {
+      "title": "Dust sprite",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Dust Sprite"
+    },
+    {
+      "title": "Dwarf Scroll",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artifacts"
+    },
+    {
+      "title": "Dwarf scroll",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artifacts"
+    },
+    {
+      "title": "Dye Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Dyeing",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Dyeing"
+    },
+    {
+      "title": "Efficient",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Egg",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Egg"
+    },
+    {
+      "title": "Egg Festival",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Egg Festival"
+    },
+    {
+      "title": "Egg Hunt",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Egg Festival"
+    },
+    {
+      "title": "Eggplant seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Eggplant Seeds"
+    },
+    {
+      "title": "Elliot",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Elliott"
+    },
+    {
+      "title": "Elliott",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Elliott"
+    },
+    {
+      "title": "Elliott's Pencil",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Elliott's Pencil"
+    },
+    {
+      "title": "Emerald Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Enchanter's Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Enchantments",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Energy Bar",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Energy"
+    },
+    {
+      "title": "Energy Tonic",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Harvey's Clinic"
+    },
+    {
+      "title": "Eric Barone",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "ConcernedApe"
+    },
+    {
+      "title": "Error item",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Error Item"
+    },
+    {
+      "title": "Excavator",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Exhaustion",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Energy"
+    },
+    {
+      "title": "Exotic Foraging Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Experience",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skills"
+    },
+    {
+      "title": "Fairy Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fairy Seeds"
+    },
+    {
+      "title": "Fall",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fall"
+    },
+    {
+      "title": "Fall Crops",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crops"
+    },
+    {
+      "title": "Fall Crops Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Fall Foraging Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Farm Maps",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farm Maps"
+    },
+    {
+      "title": "Farm Types",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farm Maps"
+    },
+    {
+      "title": "Farm building",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Carpenter's Shop"
+    },
+    {
+      "title": "Farmhouse",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farmhouse"
+    },
+    {
+      "title": "Farming",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farming"
+    },
+    {
+      "title": "Farming XP",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farming"
+    },
+    {
+      "title": "Favorite thing",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Secrets"
+    },
+    {
+      "title": "Favourite thing",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Player"
+    },
+    {
+      "title": "Feast of the Winter Star",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Feast of the Winter Star"
+    },
+    {
+      "title": "Feast of the winter star",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Feast of the Winter Star"
+    },
+    {
+      "title": "Feeding Bench",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hay Hopper"
+    },
+    {
+      "title": "Fence",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Fences",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Ferngill Republic",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Setting"
+    },
+    {
+      "title": "Fertilizer",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fertilizer"
+    },
+    {
+      "title": "Festivals",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Festivals"
+    },
+    {
+      "title": "Fiber seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fiber Seeds"
+    },
+    {
+      "title": "Fibre",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fiber"
+    },
+    {
+      "title": "Field Research Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Fighter",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Combat"
+    },
+    {
+      "title": "Fish Frenzies",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Fisher",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Fishing",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Fishing Pole",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tools"
+    },
+    {
+      "title": "Fishing Poles",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tools"
+    },
+    {
+      "title": "Fishing Presents",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Fishing Rod",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tools"
+    },
+    {
+      "title": "Fishing Treasure Chest",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Fishing Treasure Chests",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Fishing Zone",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Flower Festival",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Flower Dance"
+    },
+    {
+      "title": "Flowers",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Flowers"
+    },
+    {
+      "title": "Fodder Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Food",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cooking"
+    },
+    {
+      "title": "Footwear",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Footwear"
+    },
+    {
+      "title": "Forage",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Foraging"
+    },
+    {
+      "title": "Foraging",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Foraging"
+    },
+    {
+      "title": "Foraging XP",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Foraging"
+    },
+    {
+      "title": "Forest",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cindersap Forest"
+    },
+    {
+      "title": "Forester",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Foraging"
+    },
+    {
+      "title": "Forge",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Foroguemon",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "??Foroguemon??"
+    },
+    {
+      "title": "Friday",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Days of the Week"
+    },
+    {
+      "title": "Frost Bat",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bats"
+    },
+    {
+      "title": "Frost Jellies",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Frost Jelly",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Fruit Trees",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fruit Trees"
+    },
+    {
+      "title": "Fruit trees",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fruit Trees"
+    },
+    {
+      "title": "Fruits",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fruits"
+    },
+    {
+      "title": "Furniture",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Furniture"
+    },
+    {
+      "title": "Furniture Catalogue",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Furniture Catalogue"
+    },
+    {
+      "title": "Garbage can",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Garbage Can"
+    },
+    {
+      "title": "Garden pot",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Garden Pot"
+    },
+    {
+      "title": "Garlic seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Garlic Seeds"
+    },
+    {
+      "title": "Gatherer",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Foraging"
+    },
+    {
+      "title": "Gem Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Gemologist",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Gems",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Minerals"
+    },
+    {
+      "title": "Gemstones",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Minerals"
+    },
+    {
+      "title": "Generous",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Geodes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Minerals"
+    },
+    {
+      "title": "Geologist",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Geologist's Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Giant Crop",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crops"
+    },
+    {
+      "title": "Giant Stump",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Giant Stump"
+    },
+    {
+      "title": "Gift",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Friendship"
+    },
+    {
+      "title": "Gifting",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Friendship"
+    },
+    {
+      "title": "Gifts",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Friendship"
+    },
+    {
+      "title": "Ginger Island",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Ginger Island"
+    },
+    {
+      "title": "Goat milk",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Goat Milk"
+    },
+    {
+      "title": "Goblin Problem",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Gold Axe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Axes"
+    },
+    {
+      "title": "Gold Hoe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hoes"
+    },
+    {
+      "title": "Gold Pan",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pans"
+    },
+    {
+      "title": "Gold Pickaxe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pickaxes"
+    },
+    {
+      "title": "Gold Watering Can",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Watering Cans"
+    },
+    {
+      "title": "Gold bar",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Gold Bar"
+    },
+    {
+      "title": "Gold ingot",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Gold Bar"
+    },
+    {
+      "title": "Gold nugget",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Gold Ore"
+    },
+    {
+      "title": "Gold ore",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Gold Ore"
+    },
+    {
+      "title": "Golden clock",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Gold Clock"
+    },
+    {
+      "title": "Golden coconut",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Golden Coconut"
+    },
+    {
+      "title": "Golden walnut",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Golden Walnut"
+    },
+    {
+      "title": "Gourmand Frog",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Ginger Island"
+    },
+    {
+      "title": "Gourmet Chef",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Achievements"
+    },
+    {
+      "title": "Gourmet Tomato Salt",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Grandpa's Evaluation",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Grandpa"
+    },
+    {
+      "title": "Grandpa's Shrine",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Farm"
+    },
+    {
+      "title": "Grandpas Evaluation",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Grandpa"
+    },
+    {
+      "title": "Grange Display",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Stardew Valley Fair"
+    },
+    {
+      "title": "Grange display",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Stardew Valley Fair"
+    },
+    {
+      "title": "Granny",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Evelyn"
+    },
+    {
+      "title": "Grape starter",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Grape Starter"
+    },
+    {
+      "title": "Grass",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Grass"
+    },
+    {
+      "title": "Grass starter",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Grass Starter"
+    },
+    {
+      "title": "Green Slime",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Green Slime Egg",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Egg"
+    },
+    {
+      "title": "HMTGF",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "??HMTGF??"
+    },
+    {
+      "title": "Hardwood",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hardwood"
+    },
+    {
+      "title": "Harvey's Clinic",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Harvey's Clinic"
+    },
+    {
+      "title": "Hashbrowns",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hashbrowns"
+    },
+    {
+      "title": "Hat Mouse",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Abandoned House"
+    },
+    {
+      "title": "Hat mouse",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Abandoned House"
+    },
+    {
+      "title": "Hay Hopper",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hay Hopper"
+    },
+    {
+      "title": "Haymaker",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Heart",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Friendship"
+    },
+    {
+      "title": "Hearts",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Friendship"
+    },
+    {
+      "title": "Help Wanted",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Hen",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Chicken"
+    },
+    {
+      "title": "Henchman",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Henchman"
+    },
+    {
+      "title": "Highway 89",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Highway 89'"
+    },
+    {
+      "title": "Hilltop Farm Map",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farm Maps"
+    },
+    {
+      "title": "Hive",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bee House"
+    },
+    {
+      "title": "Hoe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hoes"
+    },
+    {
+      "title": "Hoes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hoes"
+    },
+    {
+      "title": "Hops starter",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hops Starter"
+    },
+    {
+      "title": "Horse",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Animals"
+    },
+    {
+      "title": "Hot pepper",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hot Pepper"
+    },
+    {
+      "title": "House",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farmhouse"
+    },
+    {
+      "title": "House upgrade",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farmhouse"
+    },
+    {
+      "title": "Houseplant",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "House Plant"
+    },
+    {
+      "title": "Iridium Axe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Axes"
+    },
+    {
+      "title": "Iridium Bat",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bats"
+    },
+    {
+      "title": "Iridium Hoe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hoes"
+    },
+    {
+      "title": "Iridium Milk",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skull Cavern"
+    },
+    {
+      "title": "Iridium Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Iridium Pan",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pans"
+    },
+    {
+      "title": "Iridium Pickaxe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pickaxes"
+    },
+    {
+      "title": "Iridium Ring",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Iridium Band"
+    },
+    {
+      "title": "Iridium Snake Milk",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skull Cavern"
+    },
+    {
+      "title": "Iridium Watering Can",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Watering Cans"
+    },
+    {
+      "title": "Iridium ingot",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Iridium Bar"
+    },
+    {
+      "title": "Iron bar",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Iron Bar"
+    },
+    {
+      "title": "Iron ingot",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Iron Bar"
+    },
+    {
+      "title": "Island",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Ginger Island"
+    },
+    {
+      "title": "It Howls In The Rain",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'It Howls In The Rain'"
+    },
+    {
+      "title": "J Cola Light",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "J. Cola Light"
+    },
+    {
+      "title": "Jade Hills",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Jade Hills'"
+    },
+    {
+      "title": "Jade Hills Extended",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Jade Hills Extended'"
+    },
+    {
+      "title": "Jade Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Jazz Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Jazz Seeds"
+    },
+    {
+      "title": "Jellies and Pickles",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Jellies and Pickles"
+    },
+    {
+      "title": "Jinxed",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Joja Corporation",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Setting"
+    },
+    {
+      "title": "Joja HQ Painting",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Joja HQ Painting"
+    },
+    {
+      "title": "Joja Mart",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "JojaMart"
+    },
+    {
+      "title": "Jojamart",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "JojaMart"
+    },
+    {
+      "title": "JotPK",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Journey of the Prairie King"
+    },
+    {
+      "title": "Journal scrap",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Journal Scraps"
+    },
+    {
+      "title": "Journey Of The Prairie King: The Motion Picture",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Journey Of The Prairie King: The Motion Picture'"
+    },
+    {
+      "title": "Journey of the Prairie King",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Journey of the Prairie King"
+    },
+    {
+      "title": "Junimos",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Junimos"
+    },
+    {
+      "title": "Kale seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Kale Seeds"
+    },
+    {
+      "title": "Keg Products",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Keg Productivity"
+    },
+    {
+      "title": "Kids",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Children"
+    },
+    {
+      "title": "Kitchen",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farmhouse"
+    },
+    {
+      "title": "Kitemaster 95",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Kitemaster '95'"
+    },
+    {
+      "title": "Lake Fish Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Large Egg",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Large Egg"
+    },
+    {
+      "title": "Large egg",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Large Egg"
+    },
+    {
+      "title": "Large milk",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Large Milk"
+    },
+    {
+      "title": "Lava Bat",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bats"
+    },
+    {
+      "title": "Leah",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Leah"
+    },
+    {
+      "title": "Legendary Fish",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fish"
+    },
+    {
+      "title": "Legendary Fish II",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fish"
+    },
+    {
+      "title": "Levels",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skills"
+    },
+    {
+      "title": "Lg. Futan Bear",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Lg. Futan Bear"
+    },
+    {
+      "title": "Library",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Museum"
+    },
+    {
+      "title": "Light",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Lighting",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Lightning rod",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Lightning Rod"
+    },
+    {
+      "title": "List of All Gifts",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "List of All Gifts"
+    },
+    {
+      "title": "List of Best Gifts by Villager",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "List of All Gifts"
+    },
+    {
+      "title": "List of Good Gifts By Villager",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "List of All Gifts"
+    },
+    {
+      "title": "Little Tree",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Little Tree'"
+    },
+    {
+      "title": "Living Off The Land",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Livin' Off The Land"
+    },
+    {
+      "title": "Local Legend",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Achievements"
+    },
+    {
+      "title": "Log",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Large Log"
+    },
+    {
+      "title": "Log Cabin",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cabin"
+    },
+    {
+      "title": "Lonely Stone",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Secrets"
+    },
+    {
+      "title": "Lost Books",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Lost Books"
+    },
+    {
+      "title": "Luck",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Luck"
+    },
+    {
+      "title": "Lucky Purple Shorts",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Secrets"
+    },
+    {
+      "title": "Lumberjack",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Foraging"
+    },
+    {
+      "title": "Luremaster",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Maggot",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Grub"
+    },
+    {
+      "title": "Magnetism",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Magnetism"
+    },
+    {
+      "title": "Magnifying glass",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Magnifying Glass"
+    },
+    {
+      "title": "Mahogany tree",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mahogany Tree"
+    },
+    {
+      "title": "Maple tree",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Maple Tree"
+    },
+    {
+      "title": "Marcello",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bookseller"
+    },
+    {
+      "title": "Mariner",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Marriage",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Marriage"
+    },
+    {
+      "title": "Master",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Master Angler",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Achievements"
+    },
+    {
+      "title": "Mastery Cave",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mastery Cave"
+    },
+    {
+      "title": "Max Energy",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Energy"
+    },
+    {
+      "title": "Mayonnaise",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mayonnaise"
+    },
+    {
+      "title": "Mayor",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Lewis"
+    },
+    {
+      "title": "Mayor's Manor",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mayor's Manor"
+    },
+    {
+      "title": "Mayor Lewis",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Lewis"
+    },
+    {
+      "title": "Mayor’s shorts",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Melon seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Melon Seeds"
+    },
+    {
+      "title": "Meteor",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Random Events"
+    },
+    {
+      "title": "Meteorite",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Random Events"
+    },
+    {
+      "title": "Mine",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "Minecart",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Minecart"
+    },
+    {
+      "title": "Miner",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Mineral",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Minerals"
+    },
+    {
+      "title": "Minerals",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Minerals"
+    },
+    {
+      "title": "Miners Treat",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Miner's Treat"
+    },
+    {
+      "title": "Mines",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "Mini obelisk",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mini-Obelisk"
+    },
+    {
+      "title": "Mining",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Mining Nodes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Missing Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Mister Qi",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mr. Qi"
+    },
+    {
+      "title": "Mixed Canes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mixed Cane"
+    },
+    {
+      "title": "Mixed canes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mixed Cane"
+    },
+    {
+      "title": "Modding",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Modding:Index"
+    },
+    {
+      "title": "Mods",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Modding:Index"
+    },
+    {
+      "title": "Mona",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Graveyard"
+    },
+    {
+      "title": "Monday",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Days of the Week"
+    },
+    {
+      "title": "Monster Eradication Goals",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Adventurer's Guild"
+    },
+    {
+      "title": "Moss soup",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Moss Soup"
+    },
+    {
+      "title": "Mossy Tree",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Green Rain Trees"
+    },
+    {
+      "title": "Mossy seed",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mossy Seed"
+    },
+    {
+      "title": "Mountians",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mountain"
+    },
+    {
+      "title": "Movie Poster",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Movie Theater"
+    },
+    {
+      "title": "Movie Theater",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Movie Theater"
+    },
+    {
+      "title": "Movie theatre",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Movie Theater"
+    },
+    {
+      "title": "Mr. Qi",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mr. Qi"
+    },
+    {
+      "title": "Mr Qi",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mr. Qi"
+    },
+    {
+      "title": "Multiplayer",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Multiplayer"
+    },
+    {
+      "title": "Muscle Remedy",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Harvey's Clinic"
+    },
+    {
+      "title": "Museum",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Museum"
+    },
+    {
+      "title": "Mushroom Floor",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "Mushroom Tree",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mushroom Tree"
+    },
+    {
+      "title": "Mushroom tree",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mushroom Tree"
+    },
+    {
+      "title": "Musk",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Monster Musk"
+    },
+    {
+      "title": "Mussel Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Mysterium",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Mysterium'"
+    },
+    {
+      "title": "Mystery Boxes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mystery Box"
+    },
+    {
+      "title": "Mystic Stone",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "NPC",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Villagers"
+    },
+    {
+      "title": "NPCs",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Villagers"
+    },
+    {
+      "title": "Natural Wonders: Exploring Our Vibrant World",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Natural Wonders: Exploring Our Vibrant World'"
+    },
+    {
+      "title": "Nautilus shell",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Nautilus Shell"
+    },
+    {
+      "title": "Night Fishing Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Night Market",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Night Market"
+    },
+    {
+      "title": "Night Market Fish",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fish"
+    },
+    {
+      "title": "Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Nodes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Oak resin",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Oak Resin"
+    },
+    {
+      "title": "Ocean Fish Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Oil of Garlic",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Oil of Garlic"
+    },
+    {
+      "title": "Oilmaker",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Oil Maker"
+    },
+    {
+      "title": "Omni Geode Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Omni geode",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Omni Geode"
+    },
+    {
+      "title": "Option",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Options"
+    },
+    {
+      "title": "Options",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Options"
+    },
+    {
+      "title": "Owl statue",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Random Events"
+    },
+    {
+      "title": "Pam",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pam"
+    },
+    {
+      "title": "Panning",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pans"
+    },
+    {
+      "title": "Pans",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pans"
+    },
+    {
+      "title": "Pantry",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Parrot Express",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Ginger Island"
+    },
+    {
+      "title": "Parrots",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Golden Walnut"
+    },
+    {
+      "title": "Parsnip seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Parsnip Seeds"
+    },
+    {
+      "title": "Passing out",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Energy"
+    },
+    {
+      "title": "Pathways",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Pathways'"
+    },
+    {
+      "title": "Penny",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Penny"
+    },
+    {
+      "title": "Pepper",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hot Pepper"
+    },
+    {
+      "title": "Pepper Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pepper Seeds"
+    },
+    {
+      "title": "Peppermint Coffee",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Haley"
+    },
+    {
+      "title": "Pet",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Animals"
+    },
+    {
+      "title": "Pets",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Animals"
+    },
+    {
+      "title": "Petting",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Animals"
+    },
+    {
+      "title": "Pickaxe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pickaxes"
+    },
+    {
+      "title": "Pickaxes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pickaxes"
+    },
+    {
+      "title": "Pickles",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Jellies and Pickles"
+    },
+    {
+      "title": "Pierre's",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pierre's General Store"
+    },
+    {
+      "title": "Pierre's General Store",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pierre's General Store"
+    },
+    {
+      "title": "Pierres General Store",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pierre's General Store"
+    },
+    {
+      "title": "Pine tar",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pine Tar"
+    },
+    {
+      "title": "Pinecone",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pine Cone"
+    },
+    {
+      "title": "Pinky Lemon",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "??Pinky Lemon??"
+    },
+    {
+      "title": "Pirate's Locket",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Pirate Cove",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Ginger Island"
+    },
+    {
+      "title": "Pirate’s Locket",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Piña Colada",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Piña Colada"
+    },
+    {
+      "title": "Plank Cabin",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cabin"
+    },
+    {
+      "title": "Player",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Player"
+    },
+    {
+      "title": "Pollen",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weather"
+    },
+    {
+      "title": "Poppy",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Poppy"
+    },
+    {
+      "title": "Poppy seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Poppy Seeds"
+    },
+    {
+      "title": "Potato seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Potato Seeds"
+    },
+    {
+      "title": "Potluck",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Luau"
+    },
+    {
+      "title": "Powerful",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Prairie",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Journey of the Prairie King"
+    },
+    {
+      "title": "Preserves jar",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Preserves Jar"
+    },
+    {
+      "title": "Preserving",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Primal Motion",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Primal Motion'"
+    },
+    {
+      "title": "Prismatic Slime",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Profession",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skills"
+    },
+    {
+      "title": "Professions",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skills"
+    },
+    {
+      "title": "Proficiency",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skills"
+    },
+    {
+      "title": "Prospector",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Pumpkin seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pumpkin Seeds"
+    },
+    {
+      "title": "Purple Slime",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Purple Slime Egg",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Egg"
+    },
+    {
+      "title": "Purple Sludge",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Purple mushroom",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Purple Mushroom"
+    },
+    {
+      "title": "Qi",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mr. Qi"
+    },
+    {
+      "title": "Qi's Walnut Room",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Qi's Walnut Room"
+    },
+    {
+      "title": "Quality Crops Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Queen of Sauce",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Queen of Sauce"
+    },
+    {
+      "title": "Quest",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Quests",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Raccoon",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Giant Stump"
+    },
+    {
+      "title": "Radioactive Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Radish seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Radish Seeds"
+    },
+    {
+      "title": "Railway",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Railroad"
+    },
+    {
+      "title": "Rain",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weather"
+    },
+    {
+      "title": "Rainbow shell",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rainbow Shell"
+    },
+    {
+      "title": "Rainbow trout",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rainbow Trout"
+    },
+    {
+      "title": "Raining",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weather"
+    },
+    {
+      "title": "Rancher",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farming"
+    },
+    {
+      "title": "Random Event",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Random Events"
+    },
+    {
+      "title": "Random Events",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Random Events"
+    },
+    {
+      "title": "Rare disk",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rare Disc"
+    },
+    {
+      "title": "Reaching",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Recipe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cooking"
+    },
+    {
+      "title": "Recipes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cooking"
+    },
+    {
+      "title": "Recycling Machine",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Recycling Machine"
+    },
+    {
+      "title": "Red Cabbage seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Red Cabbage Seeds"
+    },
+    {
+      "title": "Red Slime Egg",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Egg"
+    },
+    {
+      "title": "Red Sludge",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Red mullet",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Red Mullet"
+    },
+    {
+      "title": "Red snapper",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Red Snapper"
+    },
+    {
+      "title": "Refined quartz",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Refined Quartz"
+    },
+    {
+      "title": "Return sceptre",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Return Scepter"
+    },
+    {
+      "title": "Rhubarb seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rhubarb Seeds"
+    },
+    {
+      "title": "Rice shoot",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rice Shoot"
+    },
+    {
+      "title": "Ring",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rings"
+    },
+    {
+      "title": "Rings",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rings"
+    },
+    {
+      "title": "River Fish Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Riverland Farm Map",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farm Maps"
+    },
+    {
+      "title": "Rod",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tools"
+    },
+    {
+      "title": "Rubbish",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Garbage Can"
+    },
+    {
+      "title": "Ruby Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Rugs",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Furniture"
+    },
+    {
+      "title": "Ruined House",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Abandoned House"
+    },
+    {
+      "title": "Ruined house",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Abandoned House"
+    },
+    {
+      "title": "Saloon",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Stardrop Saloon"
+    },
+    {
+      "title": "Saloon Vending Machine",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Stardrop Saloon"
+    },
+    {
+      "title": "Saturday",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Days of the Week"
+    },
+    {
+      "title": "Sauna",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spa"
+    },
+    {
+      "title": "Saved Games",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Saves"
+    },
+    {
+      "title": "Saves",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Saves"
+    },
+    {
+      "title": "Scarecrow",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Scarecrow"
+    },
+    {
+      "title": "Scarecrows",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Scarecrow"
+    },
+    {
+      "title": "Scepter",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Return Scepter"
+    },
+    {
+      "title": "Sceptre",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Return Scepter"
+    },
+    {
+      "title": "Scout",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Combat"
+    },
+    {
+      "title": "Seagulls",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Animals"
+    },
+    {
+      "title": "Seasons",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Seasons"
+    },
+    {
+      "title": "Secret Notes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Secret Notes"
+    },
+    {
+      "title": "Secret notes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Secret Notes"
+    },
+    {
+      "title": "Secrets",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Secrets"
+    },
+    {
+      "title": "Seed",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crops"
+    },
+    {
+      "title": "Seed reprocessor",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Seed Maker"
+    },
+    {
+      "title": "Seedmaker",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Seed Maker"
+    },
+    {
+      "title": "Setting",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Setting"
+    },
+    {
+      "title": "Sewer",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Sewers"
+    },
+    {
+      "title": "Sewer key",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rusty Key"
+    },
+    {
+      "title": "Sewers",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Sewers"
+    },
+    {
+      "title": "Sewing",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "2 Willow Lane"
+    },
+    {
+      "title": "Shaving",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Shed",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Shed"
+    },
+    {
+      "title": "Shepherd",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farming"
+    },
+    {
+      "title": "Shipping",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Shipping"
+    },
+    {
+      "title": "Shipping Bin",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Shipping"
+    },
+    {
+      "title": "Shipping Box",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Shipping"
+    },
+    {
+      "title": "Shirts",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tailoring"
+    },
+    {
+      "title": "Shoes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Footwear"
+    },
+    {
+      "title": "Shop schedule",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Shop Schedules"
+    },
+    {
+      "title": "Shrine of Challenge",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "Shrine of challenge",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "Sign",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Sign of the Vessel",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Sign Of The Vessel"
+    },
+    {
+      "title": "Sign of the vessel",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Sign Of The Vessel"
+    },
+    {
+      "title": "Skeletons",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skeleton"
+    },
+    {
+      "title": "Skill",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skills"
+    },
+    {
+      "title": "Skill reset",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Sewers"
+    },
+    {
+      "title": "Skills",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skills"
+    },
+    {
+      "title": "Skull Cave",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skull Cavern"
+    },
+    {
+      "title": "Skull Cavern",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skull Cavern"
+    },
+    {
+      "title": "Skull Dungeon",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skull Cavern"
+    },
+    {
+      "title": "Skull Mine",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skull Cavern"
+    },
+    {
+      "title": "Skull cavern",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skull Cavern"
+    },
+    {
+      "title": "Skull key",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Skull Key"
+    },
+    {
+      "title": "Sleep",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Day Cycle"
+    },
+    {
+      "title": "Slime Egg",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Egg"
+    },
+    {
+      "title": "Slime Eggs",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Egg"
+    },
+    {
+      "title": "Slime Hutch",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Hutch"
+    },
+    {
+      "title": "Slime egg",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Egg"
+    },
+    {
+      "title": "Slime hutch",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Hutch"
+    },
+    {
+      "title": "Slime incubator",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Incubator"
+    },
+    {
+      "title": "Slimed",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Slimes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Sloth Skeleton L",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Sloth Skeleton"
+    },
+    {
+      "title": "Sloth Skeleton M",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Sloth Skeleton"
+    },
+    {
+      "title": "Sloth Skeleton R",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Sloth Skeleton"
+    },
+    {
+      "title": "Sludge",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Smapi",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Modding:Index"
+    },
+    {
+      "title": "Snow",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weather"
+    },
+    {
+      "title": "Social",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Friendship"
+    },
+    {
+      "title": "Social tab",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Friendship"
+    },
+    {
+      "title": "Solar essence",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Solar Essence"
+    },
+    {
+      "title": "Soundtrack",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Soundtrack"
+    },
+    {
+      "title": "Spa",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spa"
+    },
+    {
+      "title": "Special Order",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Special Orders",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Specialty Fish Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Spice berry",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spice Berry"
+    },
+    {
+      "title": "Spires",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Spires'"
+    },
+    {
+      "title": "Spirit's Eve",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spirit's Eve"
+    },
+    {
+      "title": "Spouse",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Marriage"
+    },
+    {
+      "title": "Spring Crops",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crops"
+    },
+    {
+      "title": "Spring Crops Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Spring Foraging Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Spring onion mastery",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spring Onion Mastery"
+    },
+    {
+      "title": "Sprinklers",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Squid Ink Ravioli Buff",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Squid fest",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "SquidFest"
+    },
+    {
+      "title": "Squidfest",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "SquidFest"
+    },
+    {
+      "title": "Stable",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Stable"
+    },
+    {
+      "title": "Stacked Joja Crates",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Stacked Joja Boxes"
+    },
+    {
+      "title": "Stairs",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Staircase"
+    },
+    {
+      "title": "Star token",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Stardew Valley Fair"
+    },
+    {
+      "title": "Stardew Fair",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Stardew Valley Fair"
+    },
+    {
+      "title": "Stardew Valley Fair",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Stardew Valley Fair"
+    },
+    {
+      "title": "Stardew Valley Museum & Library",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Museum"
+    },
+    {
+      "title": "Stardew Valley Rose",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Stardew Valley Wiki",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Stardew Valley Wiki"
+    },
+    {
+      "title": "Stardrop Saloon",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Stardrop Saloon"
+    },
+    {
+      "title": "Starfruit",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Starfruit"
+    },
+    {
+      "title": "Starfruit seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Starfruit Seeds"
+    },
+    {
+      "title": "Statue Of Blessings",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Statue Of Blessings"
+    },
+    {
+      "title": "Statue Of Perfection",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Statue Of Perfection"
+    },
+    {
+      "title": "Statue Of Uncertainty",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Sewers"
+    },
+    {
+      "title": "Statue of Endless Fortune",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Statue Of Endless Fortune"
+    },
+    {
+      "title": "Statue of Perfection",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Statue Of Perfection"
+    },
+    {
+      "title": "Statue of True Perfection",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Statue Of True Perfection"
+    },
+    {
+      "title": "Statue of Uncertainty",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Sewers"
+    },
+    {
+      "title": "Statue of perfection",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Statue Of Perfection"
+    },
+    {
+      "title": "Statue of uncertainty",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Sewers"
+    },
+    {
+      "title": "Status Effects",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Status effect",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Steel Axe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Axes"
+    },
+    {
+      "title": "Steel Hoe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Hoes"
+    },
+    {
+      "title": "Steel Pan",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pans"
+    },
+    {
+      "title": "Steel Pickaxe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pickaxes"
+    },
+    {
+      "title": "Steel Watering Can",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Watering Cans"
+    },
+    {
+      "title": "Steel pickaxe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pickaxes"
+    },
+    {
+      "title": "Stem",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artifacts"
+    },
+    {
+      "title": "Stems",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artifact Spot"
+    },
+    {
+      "title": "Stone Cabin",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cabin"
+    },
+    {
+      "title": "Stone Owl (Event)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Random Events"
+    },
+    {
+      "title": "Stone wall",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Stone Fence"
+    },
+    {
+      "title": "Storm",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weather"
+    },
+    {
+      "title": "Strange Capsule",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Random Events"
+    },
+    {
+      "title": "Strawberry seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Strawberry Seeds"
+    },
+    {
+      "title": "Strawhat",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Straw Hat"
+    },
+    {
+      "title": "Stump",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Large Stump"
+    },
+    {
+      "title": "Sturgeon Roe",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Caviar"
+    },
+    {
+      "title": "Submarine",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Night Market"
+    },
+    {
+      "title": "Suit of Armor",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Suit Of Armor"
+    },
+    {
+      "title": "Summer Crops",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crops"
+    },
+    {
+      "title": "Summer Crops Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Summer Foraging Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Summer Spangle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Summer Spangle"
+    },
+    {
+      "title": "Summer Spangle Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spangle Seeds"
+    },
+    {
+      "title": "Summer Spangle seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spangle Seeds"
+    },
+    {
+      "title": "Summer Squash Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Summer Squash Seeds"
+    },
+    {
+      "title": "Summer squash",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Summer Squash"
+    },
+    {
+      "title": "Summer squash Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Summer Squash Seeds"
+    },
+    {
+      "title": "Sun 44",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Sun 44'"
+    },
+    {
+      "title": "Sun 45",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Sun 45'"
+    },
+    {
+      "title": "Sunday",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Days of the Week"
+    },
+    {
+      "title": "Sunflower seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Sunflower Seeds"
+    },
+    {
+      "title": "Sunny",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weather"
+    },
+    {
+      "title": "Supply Crate",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Supply Crate"
+    },
+    {
+      "title": "Supply Crates",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Supply Crate"
+    },
+    {
+      "title": "Supply crates",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Supply Crate"
+    },
+    {
+      "title": "Svt",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Gold"
+    },
+    {
+      "title": "Sweet Gem Berry seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Rare Seed"
+    },
+    {
+      "title": "Swift",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Switch controls",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Controls"
+    },
+    {
+      "title": "Sword",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weapons"
+    },
+    {
+      "title": "Swords",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weapons"
+    },
+    {
+      "title": "Tables",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Furniture"
+    },
+    {
+      "title": "Tackle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tackle"
+    },
+    {
+      "title": "Tailoring",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tailoring"
+    },
+    {
+      "title": "Tapper (profession)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Foraging"
+    },
+    {
+      "title": "Tappers",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tapper"
+    },
+    {
+      "title": "Tapping",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tapper"
+    },
+    {
+      "title": "Tea",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Green Tea"
+    },
+    {
+      "title": "Tea Leaves",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tea Leaves"
+    },
+    {
+      "title": "Telephone",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Telephone"
+    },
+    {
+      "title": "Television",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Television"
+    },
+    {
+      "title": "The Beach",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Beach"
+    },
+    {
+      "title": "The Brave Little Sapling",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'The Brave Little Sapling'"
+    },
+    {
+      "title": "The Cave",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Cave"
+    },
+    {
+      "title": "The Dangerous Mines",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "The Desert",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Desert"
+    },
+    {
+      "title": "The Farm",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Farm"
+    },
+    {
+      "title": "The Farm Cave",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Cave"
+    },
+    {
+      "title": "The Farmer",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Player"
+    },
+    {
+      "title": "The Forest",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cindersap Forest"
+    },
+    {
+      "title": "The Lake",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mountain"
+    },
+    {
+      "title": "The Merpeople",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Merpeople"
+    },
+    {
+      "title": "The Mine",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "The Mines",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "The Miracle At Coldstar Ranch",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'The Miracle At Coldstar Ranch'"
+    },
+    {
+      "title": "The Missing Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "The Mountain",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mountain"
+    },
+    {
+      "title": "The Mushroom Floor",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "The Muzzamaroo",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'The Muzzamaroo'"
+    },
+    {
+      "title": "The Player",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Player"
+    },
+    {
+      "title": "The Quarry",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quarry"
+    },
+    {
+      "title": "The Queen of Sauce",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Queen of Sauce"
+    },
+    {
+      "title": "The Ranch",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Marnie's Ranch"
+    },
+    {
+      "title": "The Saloon",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Stardrop Saloon"
+    },
+    {
+      "title": "The Sewer",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Sewers"
+    },
+    {
+      "title": "The Sewers",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Sewers"
+    },
+    {
+      "title": "The Shrine of Illusions",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Shrine of Illusions"
+    },
+    {
+      "title": "The Spa",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spa"
+    },
+    {
+      "title": "The Stardrop Saloon",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Stardrop Saloon"
+    },
+    {
+      "title": "The Summit",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Summit"
+    },
+    {
+      "title": "The Woods",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cindersap Forest"
+    },
+    {
+      "title": "The Zuzu City Express",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'The Zuzu City Express'"
+    },
+    {
+      "title": "The beach",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Beach"
+    },
+    {
+      "title": "The mines",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Mines"
+    },
+    {
+      "title": "The sewers",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Sewers"
+    },
+    {
+      "title": "Theater",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Movie Theater"
+    },
+    {
+      "title": "Thursday",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Days of the Week"
+    },
+    {
+      "title": "Tide Pools",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "The Beach"
+    },
+    {
+      "title": "Tiger Slime Egg",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slime Egg"
+    },
+    {
+      "title": "Tiger slime",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Slimes"
+    },
+    {
+      "title": "Tiger trout",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tiger Trout"
+    },
+    {
+      "title": "Tiller",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Farming"
+    },
+    {
+      "title": "Time",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Day Cycle"
+    },
+    {
+      "title": "Tipsy",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Tomato seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tomato Seeds"
+    },
+    {
+      "title": "Tomatoes",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tomato"
+    },
+    {
+      "title": "Tools",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tools"
+    },
+    {
+      "title": "Topaz Node",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Mining"
+    },
+    {
+      "title": "Town",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Pelican Town"
+    },
+    {
+      "title": "Tracker",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Foraging"
+    },
+    {
+      "title": "Trailer",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Trailer"
+    },
+    {
+      "title": "Train",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Railroad"
+    },
+    {
+      "title": "Train Platform",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Railroad"
+    },
+    {
+      "title": "Trapper",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fishing"
+    },
+    {
+      "title": "Trash Bear",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cindersap Forest"
+    },
+    {
+      "title": "Trash bear",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Cindersap Forest"
+    },
+    {
+      "title": "Trash catalogue",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Trash Catalogue"
+    },
+    {
+      "title": "Traveling cart",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Traveling Cart"
+    },
+    {
+      "title": "Travelling Cart",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Traveling Cart"
+    },
+    {
+      "title": "Tree fertilizer",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tree Fertilizer"
+    },
+    {
+      "title": "Trimmed Lucky Purple Shorts",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Secrets"
+    },
+    {
+      "title": "Tuesday",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Days of the Week"
+    },
+    {
+      "title": "Tulip Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tulip Bulb"
+    },
+    {
+      "title": "Tulip seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Tulip Bulb"
+    },
+    {
+      "title": "Tv",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Television"
+    },
+    {
+      "title": "Twigs",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artifact Spot"
+    },
+    {
+      "title": "VGA Paradise",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'VGA Paradise'"
+    },
+    {
+      "title": "Vampiric",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Vanilla Villa",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Vanilla Villa'"
+    },
+    {
+      "title": "Vault",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Vegetable Stew",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Vegetable Medley"
+    },
+    {
+      "title": "Vegetables",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Vegetables"
+    },
+    {
+      "title": "Version History",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Version History"
+    },
+    {
+      "title": "Version history",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Version History"
+    },
+    {
+      "title": "Villager",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Villagers"
+    },
+    {
+      "title": "Villagers",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Villagers"
+    },
+    {
+      "title": "Void Spirit",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Adventurer's Guild"
+    },
+    {
+      "title": "Void mayo",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Void Mayonnaise"
+    },
+    {
+      "title": "Volcano Caldera",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Forge"
+    },
+    {
+      "title": "Volcano Dungeon",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Volcano Dungeon"
+    },
+    {
+      "title": "Wallet",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Special Items & Powers"
+    },
+    {
+      "title": "War Memento",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Warp Totem",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Warp Totem"
+    },
+    {
+      "title": "Warp Totem Beach",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Warp Totem: Beach"
+    },
+    {
+      "title": "Warp Totem Farm",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Warp Totem: Farm"
+    },
+    {
+      "title": "Warp Totem Mountain",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Warp Totem: Mountains"
+    },
+    {
+      "title": "Warp Totem Mountains",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Warp Totem: Mountains"
+    },
+    {
+      "title": "Warrior Energy",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Watering Can",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Watering Cans"
+    },
+    {
+      "title": "Watering Cans",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Watering Cans"
+    },
+    {
+      "title": "Watering can",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Watering Cans"
+    },
+    {
+      "title": "Weapons",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weapons"
+    },
+    {
+      "title": "Weather",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weather"
+    },
+    {
+      "title": "Wedding",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Marriage"
+    },
+    {
+      "title": "Wednesday",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Days of the Week"
+    },
+    {
+      "title": "Weeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Weeds"
+    },
+    {
+      "title": "Welwick",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Television"
+    },
+    {
+      "title": "Wheat seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Wheat Seeds"
+    },
+    {
+      "title": "Wild Honey",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Honey"
+    },
+    {
+      "title": "Wild Horseradish",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Wild Horseradish"
+    },
+    {
+      "title": "Wild Plum",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Wild Plum"
+    },
+    {
+      "title": "Wild Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Crafting"
+    },
+    {
+      "title": "Wild Seeds (Fa)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Fall Seeds"
+    },
+    {
+      "title": "Wild Seeds (Sp)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Spring Seeds"
+    },
+    {
+      "title": "Wild Seeds (Su)",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Summer Seeds"
+    },
+    {
+      "title": "Wild bait",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Wild Bait"
+    },
+    {
+      "title": "Willy",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Willy"
+    },
+    {
+      "title": "Wind spire",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Wind Spire"
+    },
+    {
+      "title": "Windspire",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Wind Spire"
+    },
+    {
+      "title": "Winter Foraging Bundle",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Bundles"
+    },
+    {
+      "title": "Winter Seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Winter Seeds"
+    },
+    {
+      "title": "Witch",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Random Events"
+    },
+    {
+      "title": "Witch's Hut",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Witch's Hut"
+    },
+    {
+      "title": "Wizard",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Wizard"
+    },
+    {
+      "title": "Wizard Tower",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Wizard's Tower"
+    },
+    {
+      "title": "World",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Setting"
+    },
+    {
+      "title": "Worms",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Artifact Spot"
+    },
+    {
+      "title": "Wriggling Worm",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Quests"
+    },
+    {
+      "title": "Wumbus",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "'Wumbus'"
+    },
+    {
+      "title": "Yam seeds",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Yam Seeds"
+    },
+    {
+      "title": "Yoba’s Blessing",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Buffs"
+    },
+    {
+      "title": "Zuzu City",
+      "reason": "Redirect or duplicate canonical article",
+      "canonical_title": "Setting"
+    }
+  ],
+  "snapshot_sha256": "9b7a965819651aa78639c4c8c3b83e0136ea0c976add9dea834b959ae277313f",
+  "sources": [
+    {
+      "name": "Stardew Valley Wiki · official API (browser)",
+      "source_type": "wiki",
+      "url": "https://stardewvalleywiki.com/mediawiki/api.php",
+      "license": "CC BY-NC-SA 3.0; individual pages may note exceptions",
+      "document_count": 4,
+      "browser_capture_sha256": "d53b4f920726efe21629905f9e2632d7b93469ec8e56608891481fd1346b364c",
+      "revisions": {
+        "wiki-345": {
+          "title": "Crops",
+          "revision": 193979,
+          "retrieved_at": "2026-11-18T11:52:03.487Z"
+        },
+        "wiki-2489": {
+          "title": "Catfish",
+          "revision": 194361,
+          "retrieved_at": "2026-11-18T11:52:03.732Z"
+        },
+        "wiki-527": {
+          "title": "Bundles",
+          "revision": 195448,
+          "retrieved_at": "2026-11-18T11:52:04.025Z"
+        },
+        "wiki-262": {
+          "title": "Abigail",
+          "revision": 195346,
+          "retrieved_at": "2026-11-18T11:52:04.450Z"
+        }
+      }
+    },
+    {
+      "name": "Stardew Valley Wiki · August 2026 snapshot",
+      "source_type": "wiki",
+      "url": "https://github.com/cristinakity/offline-stardew-valley-wiki/releases/tag/v2.0.0",
+      "download_url": "https://github.com/cristinakity/offline-stardew-valley-wiki/releases/download/v2.0.0/wiki-content-20260811T015121Z-7206e5e0cacc.tar.zst",
+      "license": "CC BY-NC-SA 3.0; individual pages may note exceptions",
+      "revision_or_commit": "dc492978abd62f07550b91f8357aa3ad8a3d1dca",
+      "snapshot_id": "20260811T015121Z-7206e5e0cacc",
+      "snapshot_at": "2026-08-11T01:51:21.191066+00:00",
+      "retrieved_at": "2026-11-14T08:23:14.784038+00:00",
+      "status": "verified snapshot; live Wiki API returned HTTP 403 during setup",
+      "document_count": 2007
+    },
+    {
+      "name": "Stardew Valley structured game data",
+      "source_type": "github",
+      "url": "https://github.com/chiefpansancolt/stardew-valley-data",
+      "license": "MIT (repository declaration)",
+      "revision_or_commit": "028b2966fee9111df26af96fd655d129e1cc0510",
+      "retrieved_at": "2026-11-14T08:23:14.784038+00:00",
+      "game_version": null,
+      "document_count": 224
+    }
+  ],
+  "previous_corpus_sha256": "87020189a55a09342d6c20382a931b6a48ee85f26ec569794691571c1271a679",
+  "wiki_documents_with_sort_metadata_removed": 1588,
+  "base_corpus_sha256": "cc81943070e27459f3c5fa49e61b02302c782ccf992c4204f9d5466bb9463d00"
+}

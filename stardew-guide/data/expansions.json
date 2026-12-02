@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "description": "Manually specified domain rules authored by the development assistant; these rules are a hypothesis, not measured improvements. No test labels were used to tune them.",
+  "max_added_terms": 4,
+  "rules": [
+    {"id":"gift-vocabulary","triggers":["present","presents","gift","gifts"],"terms":["gift","gifts","friendship"],"source":"Domain terminology: Stardew Valley Wiki / Friendship"},
+    {"id":"villager-preferences","triggers":["likes","loves","favorite","favourite","dislikes"],"terms":["gifts","villager"],"source":"Domain terminology: Stardew Valley Wiki / Friendship"},
+    {"id":"angling-vocabulary","triggers":["catch","angling","fish","fishes"],"terms":["fishing","fish"],"source":"Domain terminology: Stardew Valley Wiki / Fishing"},
+    {"id":"wet-weather","triggers":["rainy","raining"],"terms":["rain"],"source":"Domain terminology: Stardew Valley Wiki / Weather"},
+    {"id":"harvest-vocabulary","triggers":["grow","growing","plant","plants","harvest","vegetables"],"terms":["crops","growth"],"source":"Domain terminology: Stardew Valley Wiki / Crops"},
+    {"id":"crop-yield","triggers":["regrows","regrow","regrowing","reharvest"],"terms":["regrowth","harvest"],"source":"Domain terminology: Stardew Valley Wiki / Crops"},
+    {"id":"bundle-vocabulary","triggers":["community center","community centre","donate","donation","junimo"],"terms":["bundles","bundle"],"source":"Domain terminology: Stardew Valley Wiki / Bundles"},
+    {"id":"greenhouse-unlock","triggers":["greenhouse"],"terms":["pantry","bundles"],"source":"Domain terminology: Stardew Valley Wiki / Pantry"},
+    {"id":"money-vocabulary","triggers":["profit","profitable","worth","sell","selling","money"],"terms":["price","gold"],"source":"Domain terminology: Stardew Valley Wiki / Crops"},
+    {"id":"ocean-vocabulary","triggers":["sea","seaside","beach"],"terms":["ocean"],"source":"Domain terminology: Stardew Valley Wiki / Fishing"},
+    {"id":"npc-vocabulary","triggers":["npc","npcs","people","villagers"],"terms":["villager","friendship"],"source":"Domain terminology: Stardew Valley Wiki / Villagers"}
+  ]
+}

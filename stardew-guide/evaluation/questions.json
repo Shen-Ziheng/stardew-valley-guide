@@ -1,0 +1,194 @@
+[
+  {
+    "id": "crops-01",
+    "text": "Should I plant strawberry seeds right after the first Egg Festival or save them for year two?",
+    "topic": "crops",
+    "split": "dev",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/16gxff6/"
+  },
+  {
+    "id": "crops-02",
+    "text": "Why did some of my pumpkins take longer to mature when I planted them all on the same day?",
+    "topic": "crops",
+    "split": "dev",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/1vaw8p0/"
+  },
+  {
+    "id": "crops-03",
+    "text": "Will my melons survive when summer ends if they're still growing?",
+    "topic": "crops",
+    "split": "test",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/1qs8tzf/"
+  },
+  {
+    "id": "crops-04",
+    "text": "For Ancient Fruit in the greenhouse, should I use Speed-Gro or fertilizer if I'm turning it into wine?",
+    "topic": "crops",
+    "split": "test",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/tnyz9z/"
+  },
+  {
+    "id": "crops-05",
+    "text": "How do I harvest a giant pumpkin, and can I leave it there through winter?",
+    "topic": "crops",
+    "split": "test",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/1qdt6ph/"
+  },
+  {
+    "id": "crops-06",
+    "text": "Can I plant fruit tree saplings on the tiles around the edge of the greenhouse?",
+    "topic": "crops",
+    "split": "test",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/1q37ngk/"
+  },
+  {
+    "id": "fishing-01",
+    "text": "I'm new to fishing on Switch. What does the Training Rod do, and how can I make the minigame easier?",
+    "topic": "fishing",
+    "split": "dev",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/1erfqf2/"
+  },
+  {
+    "id": "fishing-02",
+    "text": "Where should I fish for money early in the game?",
+    "topic": "fishing",
+    "split": "dev",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/fishing-spots.36230/"
+  },
+  {
+    "id": "fishing-03",
+    "text": "How can I catch a catfish in my first spring with a low fishing level?",
+    "topic": "fishing",
+    "split": "test",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/1un0gch/"
+  },
+  {
+    "id": "fishing-04",
+    "text": "When and where can I get a walleye for the Community Center?",
+    "topic": "fishing",
+    "split": "test",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/how-to-catch-a-walleye-and-or-a-sturgeon-and-or-an-eel.49034/"
+  },
+  {
+    "id": "fishing-05",
+    "text": "I only have a few crab pots and some bait. Does it matter whether I put the pots in the ocean or a river?",
+    "topic": "fishing",
+    "split": "test",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/rock-crabs-not-going-in-inventory-after-being-killed.10809/"
+  },
+  {
+    "id": "fishing-06",
+    "text": "What game version lets me put the Legend in a fish pond?",
+    "topic": "fishing",
+    "split": "test",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/1q72goh/"
+  },
+  {
+    "id": "bundles-01",
+    "text": "We saw the Community Center cutscene in co-op. What do we do to unlock the bundles?",
+    "topic": "bundles",
+    "split": "dev",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/community-center-not-working.27834/"
+  },
+  {
+    "id": "bundles-02",
+    "text": "Which Fish Tank bundle fish should I catch first in spring so I don't miss them until next year?",
+    "topic": "bundles",
+    "split": "dev",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/the-best-order-to-catch-fish-for-the-community-center.13945/"
+  },
+  {
+    "id": "bundles-03",
+    "text": "How can I get the red cabbage for the Dye Bundle in year one?",
+    "topic": "bundles",
+    "split": "test",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/finishing-the-community-center-in-the-1st-year.4052/"
+  },
+  {
+    "id": "bundles-04",
+    "text": "Can I donate another copy of an item I've already put in the Animal Bundle?",
+    "topic": "bundles",
+    "split": "test",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/bug-for-community-center.10328/"
+  },
+  {
+    "id": "bundles-05",
+    "text": "What can I turn in for the Missing Bundle after I finish the Community Center?",
+    "topic": "bundles",
+    "split": "test",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/completing-the-community-center-and-the-missing-bundle-on-the-earliest-possible-day.7202/"
+  },
+  {
+    "id": "bundles-06",
+    "text": "How many gold-star crops do I need for the Quality Crops Bundle to unlock the greenhouse?",
+    "topic": "bundles",
+    "split": "test",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/hardest-room-in-community-center-for-you.7883/"
+  },
+  {
+    "id": "gifts-01",
+    "text": "What can I give Sebastian early on to raise our friendship?",
+    "topic": "gifts",
+    "split": "dev",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/1hfphwo/"
+  },
+  {
+    "id": "gifts-02",
+    "text": "How many hearts do I need to ask someone to dance at my first Flower Dance, and can gifts get me there?",
+    "topic": "gifts",
+    "split": "dev",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/flower-dance.8662/"
+  },
+  {
+    "id": "gifts-03",
+    "text": "Do gifts work differently after marriage? My friendship with Leah seems stuck at ten hearts.",
+    "topic": "gifts",
+    "split": "test",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/please-help-friendship-doesnt-increase-after-marriage-windows.42731/"
+  },
+  {
+    "id": "gifts-04",
+    "text": "Can I give Leo a Stardrop Tea and a loved gift on his birthday, and how much friendship is that worth?",
+    "topic": "gifts",
+    "split": "test",
+    "origin": "Adapted from a player discussion on the Stardew Valley Forums",
+    "source_url": "https://forums.stardewvalley.net/threads/bug-related-to-friendship-score-and-cooking-recipes-earned-from-it.36744/"
+  },
+  {
+    "id": "gifts-05",
+    "text": "Why aren't my gifts to the Dwarf raising his friendship?",
+    "topic": "gifts",
+    "split": "test",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/18d3cic/"
+  },
+  {
+    "id": "gifts-06",
+    "text": "I've already given a villager two gifts this week. Can I still give them something on their birthday?",
+    "topic": "gifts",
+    "split": "test",
+    "origin": "Adapted from a player discussion on r/StardewValley",
+    "source_url": "https://www.reddit.com/r/StardewValley/comments/1ewn621/"
+  }
+]
